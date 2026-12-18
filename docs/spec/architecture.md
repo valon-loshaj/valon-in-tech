@@ -14,10 +14,9 @@
 src/                  # source of truth (not deployed)
   _includes/          # layouts and partials (head, nav, footer)
   _data/              # site-wide data (nav links, social links)
-  index.md            # home
-  about.md
+  index.njk           # home (owner-written intro)
   now.md
-  projects.md
+  projects.njk
   blog/
     index.njk         # post list, generated from posts
     <slug>.md         # one file per post (title, date, subtitle front matter)
@@ -37,8 +36,7 @@ tools/                # Eleventy config, package.json, checks
 
 | Page | New URL | Old URL (301 redirect) |
 |---|---|---|
-| Home | `/` | |
-| About | `/about/` | `/pages/about-me.html` |
+| Home | `/` | `/pages/about-me.html` (the About page is retired, REQ-03) |
 | Projects | `/projects/` | `/pages/portfolio.html` |
 | Now | `/now/` | |
 | Blog index | `/blog/` | `/pages/blog.html` |
@@ -51,8 +49,8 @@ Redirects live in `netlify.toml`.
 Each step is its own PR, previewed and published separately.
 
 1. ✅ **Foundation.** Add Eleventy and move the sources to `src/`, with shared layout templates. The site looks the same as before. Add the CI drift check and update CLAUDE.md and `security.md`. *(NFR-05, B-04, B-06)*
-2. **Content.** Home intro, a refreshed About page with experience and current role, Projects with Side Quest only, and the Now page. *(REQ-01, 03, 05, 06, 07)*
-3. **Blog.** Migrate the 10 posts, add the post list, and add redirects for the old page URLs. *(REQ-04)*
+2. ✅ **Content.** Home intro, retire the About page, Projects with Side Quest only, the Now page, nav `Home · Now · Blog · Projects`, and redirects for the old page URLs. *(REQ-01, 03, 05, 06, 07)*
+3. **Blog.** Migrate the 10 posts and add the post list at `/blog/`. *(REQ-04)*
 4. **Design and accessibility.** A fresh visual design (workshopped with the owner first), OS-aware theme, typography, accessibility fixes and image optimisation. *(NFR-02, 03, 04, B-07–B-11)*
 5. **Hardening.** Move the CSP and other security headers into `netlify.toml`, and add page metadata. *(NFR-07, B-02, B-10)*
 6. **After launch.** Retire the stand-alone blog and alias `blog.valonintech.dev` here for the redirects.

@@ -425,3 +425,15 @@ footer {
 [data-theme="dark"] .vertical-elements a {
 	color: #bdc3c7;
 }
+/* Long-form text (home intro, Now page): left-aligned for readability.
+   Interim styling until the redesign (architecture.md, step 4). */
+.page {
+	line-height: 1.6;
+	max-width: 600px;
+	text-align: left;
+	width: 100%;
+}
+
+.page h3 {
+	margin-bottom: 0.5rem;
+}
