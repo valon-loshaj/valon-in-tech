@@ -1,29 +1,22 @@
 ---
 layout: base.njk
 ---
-	<section id="homepage">
-		<img class="profile-picture" src="/assets/profile-picture.jpeg" alt="Valon Loshaj">
-		<div id="title-header">
-			<h1>Valon Loshaj</h1>
-		</div>
-	</section>
-	<section id="homepage-welcome">
-		<div class="page">
+			<div class="hero">
+				<figure class="photo">
+					<img src="/assets/profile-picture.jpeg" alt="Valon Loshaj" width="256" height="256">
+				</figure>
+				<div>
+					<p class="prompt"><span>$</span> whoami</p>
+					<h1>Valon Loshaj<span class="cursor" aria-hidden="true"></span></h1>
+				</div>
+			</div>
 			<p>Welcome to my site 🙃</p>
 			<p>I use this as a home for things about me, my projects, interests and the occasional writings that I post.</p>
 			<p>I'm a Software Engineer in NYC, and I've always had a deep passion for technology. Outside of work, I have an amazing wife that I love traveling with and exploring new places around the world. My many hobbies include reading, running, resistance training, coding and trying many of the amazing restaurants NYC has to offer (my wife and I are big foodies).</p>
 			<p>I'm originally from Kosovo. My family and I came to the USA in the 80’s and had very humble beginnings in NYC. It was tough, but it ingrained a certain level of grit in me that I value very much. Those humble beginnings have taught me to really appreciate all the little things in life. Especially as I've grown in my career and experienced professional success.</p>
 			<p>Thanks for visiting. I hope that you find interesting ideas while looking around. And I hope you leave feeling like the content made you think about things at a different level, or from a different perspective. Cheers!</p>
-		</div>
-		<div class="vertical-elements">
-			<a href="/now/" id="now">
-				<h3>Now</h3>
-			</a>
-			<a href="/blog/" id="blog">
-				<h3>Blog</h3>
-			</a>
-			<a href="/projects/" id="projects">
-				<h3>Projects</h3>
-			</a>
-		</div>
-	</section>
+			<h2>latest writing</h2>
+			{%- set posts = collections.posts | reverse %}
+			{%- set posts = posts.slice(0, 3) %}
+			{% include "post-list.njk" %}
+			<p><a href="/blog/">cd ~/blog →</a></p>
