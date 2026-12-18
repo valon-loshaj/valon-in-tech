@@ -129,11 +129,10 @@ None of the links were checked for liveness, because those hosts are outside thi
 
 **Build config**
 - `netflify.toml` is misspelled, so Netlify ignores it. The effective build settings live in the Netlify UI.
-- The publish directory must be the repo root, because `index.html` is at the root and the nav uses root-relative `/pages/…` paths. **[inferred, confirm in the Netlify UI]**
-- There is no build command. **[inferred]**
+- The publish directory is the repo root and there is no build command. **[owner]** As a result every tracked file is publicly served, including `README.md`, `LICENSE`, `netflify.toml`, `.vscode/settings.json` and `.DS_Store`.
 
 **Domains**
-- The apex domain is `valonintech.dev`, registered through Netlify. **[inferred from the README and subdomain links]**
+- The apex domain is `valonintech.dev`, registered through Netlify. **[owner]**
 - `blog.` and `projects.` are separate sites outside this repo. **[inferred]**
 
 **GitHub statuses**
@@ -172,6 +171,6 @@ None of the links were checked for liveness, because those hosts are outside thi
 | B-09 | Accessibility | No `lang` attribute. The menu button is a `<div>`: not keyboard-focusable, no `aria-expanded`. The outlined text has weak contrast. The theme toggle label never changes. Stray `profile-picture` attribute on the `<img>`. No reduced-motion support. | Medium |
 | B-10 | SEO / meta | No description, Open Graph or canonical tags. Page titles are inconsistent ("Portfolio" vs "Projects"). | Low |
 | B-11 | Performance | An 864K PNG is used as the favicon, declared as `image/x-icon`. Large unoptimised images. No `width`/`height` attributes (layout shift) and no lazy loading. | Medium |
-| B-12 | Hygiene | `.DS_Store` files are tracked, `.gitignore` is empty, the `.vscode` settings are unrelated to this project (MuleSoft excludes), and two assets are unused. | Low |
+| B-12 | Hygiene | `.DS_Store` files are tracked (and publicly served), `.gitignore` is empty, the `.vscode` settings are unrelated to this project (MuleSoft excludes), and two assets are unused. | Low |
 | B-13 | Docs | The README is outdated: it mentions Heroku, "under construction" pages and Next.js/Astro plans. | Low |
-| B-14 | Content | The headline "Software Developer" and the consultancy copy may no longer be current. | Owner to confirm |
+| B-14 | Content | The headline "Software Developer" and the consultancy copy are outdated: Valon is now a software engineer at Salesforce. **[owner]** | Medium |

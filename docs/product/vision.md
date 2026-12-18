@@ -31,7 +31,7 @@ Valon's personal site. Per the original README, it should be:
 ## Open questions for the redesign
 
 1. Who is the primary audience, and what should they do after landing?
-2. How should Valon be positioned (title, current role, focus areas)? Is the current copy still accurate (B-14)?
+2. How should Valon be positioned (title, focus areas)? Known: Valon is now a software engineer at Salesforce, and the consultancy copy is outdated (B-14).
 3. Where does the blog live: on the subdomain, integrated here, or just linked out?
 4. What is the source of truth for projects: hand-curated, or pulled from GitHub?
 5. How should people get in touch: LinkedIn and GitHub only, or also email or a form?
