@@ -13,7 +13,7 @@
 | REQ-01 | The home page opens with a personal, welcoming intro in Valon's own voice: what the site is, life and interests outside work, roots in Kosovo and the grit that came from them, and an invitation to think. The heading is just the name, with no job-title tagline. | Copy in `copy/home.md`. Fixes B-14. |
 | REQ-02 | The site conveys independent, critical, human-centred thinking through its content and craft, without explicit slogans. | A tone guide for all copy. Reviewed by the owner on every content PR. |
 | REQ-03 | The About page tells Valon's story and covers the current role (software engineer at Salesforce). | Replaces the outdated consultancy copy. |
-| REQ-04 | The blog lives on `valonintech.dev`. Posts are readable here, and existing links to `blog.valonintech.dev` keep working through redirects. | 10 existing Markdown posts, dated by their front matter. ADR 0004. The stand-alone blog site is retired after migration. |
+| REQ-04 | The blog lives on `valonintech.dev`. Posts are readable here, and existing links to `blog.valonintech.dev` keep working through redirects. | 10 existing Markdown posts, dated by their front matter. ADR 0004. The stand-alone blog site is retired after migration, and `blog.valonintech.dev` becomes an alias of this site so old links redirect. |
 | REQ-05 | Projects are hand-curated, and each one has a short write-up. For now only Side Quest is listed; the owner will refresh the list with new work. | *(proposed)* Each write-up covers why it was built and what was learned, which supports REQ-02. |
 | REQ-06 | A Now page shows what Valon is currently focused on, reading or thinking about, with a "last updated" date. | |
 | REQ-07 | A recruiter can find the current role, an experience summary and LinkedIn within one click of the home page. These are secondary in the layout. | |
@@ -31,7 +31,6 @@
 | NFR-06 | Stability first. Experiments never ship on the main site. | |
 | NFR-07 | Basic metadata on every page: description, social preview and canonical URL. | B-10 |
 
-## Open questions
+## Decided
 
-1. **Old blog links (REQ-04).** After the stand-alone blog is retired, should `blog.valonintech.dev` become a domain alias of this site so old links redirect? Recommended: yes. Otherwise every shared link to a post breaks.
-2. **Visual direction.** Keep the current look and clean it up, or do a fresh visual design? This decides delivery step 4 in `docs/spec/architecture.md`.
+- **Visual direction:** a fresh design, to be workshopped with the owner in delivery step 4 (`docs/spec/architecture.md`).
