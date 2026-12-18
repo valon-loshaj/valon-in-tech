@@ -10,7 +10,7 @@
 
 | ID | Requirement | Notes |
 |---|---|---|
-| REQ-01 | The home page opens with a personal, welcoming intro in Valon's own voice: what the site is, life and interests outside work, roots in Kosovo and the grit that came from them, and an invitation to think. The heading is just the name, with no job-title tagline. | Owner-written copy lives in `src/index.njk`. Fixes B-14. |
+| REQ-01 | The home page opens with a personal, welcoming intro in Valon's own voice: what the site is, life and interests outside work, roots in Kosovo and the grit that came from them, and an invitation to think. The heading is just the name, with no job-title tagline. Below the intro, the three newest posts are listed. | Owner-written copy lives in `src/index.njk`. Fixes B-14. |
 | REQ-02 | The site conveys independent, critical, human-centred thinking through its content and craft, without explicit slogans. | A tone guide for all copy. Reviewed by the owner on every content PR. |
 | REQ-03 | ~~About page~~ **Retired.** The home intro is the about. The old About URL redirects to `/`. The page can come back later if it's needed. | Owner decision, 2026-12-18 |
 | REQ-04 | The blog lives on `valonintech.dev`. Posts are readable here, and existing links to `blog.valonintech.dev` keep working through redirects. | The 9 posts listed on the old blog, dated as its list page showed them (some front matter years were typos). "Integer to Roman", which was unlisted there, is not migrated. ADR 0004. The stand-alone blog site is retired after migration, and `blog.valonintech.dev` becomes an alias of this site so old links redirect. |
@@ -33,4 +33,4 @@
 
 ## Decided
 
-- **Visual direction:** a fresh design, to be workshopped with the owner in delivery step 4 (`docs/spec/architecture.md`).
+- **Visual direction:** an engineer's notebook meets the terminal: graph paper in light mode, a graphite terminal in dark mode, all monospace system fonts. Workshopped with the owner in step 4; details in `docs/spec/design.md`.

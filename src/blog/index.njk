@@ -1,17 +1,9 @@
 ---
 layout: page.njk
 title: Blog
+prompt: ls -t ~/blog
 eleventyExcludeFromCollections: true
 ---
-		<h1>Blog</h1>
-		<ul class="post-list">
-		{%- for post in collections.posts | reverse %}
-			<li>
-				<a href="{{ post.url }}">{{ post.data.title }}</a>
-				<time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time>
-				{%- if post.data.subtitle %}
-				<p>{{ post.data.subtitle }}</p>
-				{%- endif %}
-			</li>
-		{%- endfor %}
-		</ul>
+			<h1>Blog</h1>
+			{%- set posts = collections.posts | reverse %}
+			{% include "post-list.njk" %}

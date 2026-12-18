@@ -1,7 +1,7 @@
 ---
 layout: page.njk
 title: Now
-showMenu: true
+prompt: cat ~/now.md
 permalink: /now/
 ---
 # Now

@@ -1,13 +1,14 @@
 ---
-layout: page.njk
+layout: base.njk
 ---
-		<article>
-			<header>
-				<h1>{{ title }}</h1>
-				<time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time>
-				{%- if subtitle %}
-				<p class="subtitle">{{ subtitle }}</p>
-				{%- endif %}
-			</header>
+			<article>
+				<header>
+					<p class="prompt"><span>$</span> cat ~/blog/{{ page.fileSlug }}.md</p>
+					<h1>{{ title }}</h1>
+					<time datetime="{{ page.date | isoDate }}">{{ page.date | isoDate }}</time>
+					{%- if subtitle %}
+					<p class="subtitle">{{ subtitle }}</p>
+					{%- endif %}
+				</header>
 {{ content | safe }}
-		</article>
+			</article>
