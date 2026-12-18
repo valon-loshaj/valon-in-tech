@@ -6,10 +6,10 @@
 
 Valon's personal site. Per the original README, it should be:
 
-1. **An introduction**: who Valon is and what he does.
-2. **A jumping-off point** to his projects and blog.
+1. **An introduction**: who Valon is and what Valon does.
+2. **A jumping-off point** to Valon's projects and blog.
 3. **A way to get in touch.**
-4. **A playground**: somewhere to try out things he sees elsewhere on the web.
+4. **A playground**: somewhere to try out things Valon sees elsewhere on the web.
 
 ## Principles (as-is)
 
