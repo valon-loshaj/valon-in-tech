@@ -50,7 +50,7 @@ Redirects live in `netlify.toml`.
 
 Each step is its own PR, previewed and published separately.
 
-1. **Foundation.** Add Eleventy and move the sources to `src/`, with shared layout templates. The site looks the same as before. Add the CI drift check and update CLAUDE.md and `security.md`. *(NFR-05, B-04, B-06)*
+1. ✅ **Foundation.** Add Eleventy and move the sources to `src/`, with shared layout templates. The site looks the same as before. Add the CI drift check and update CLAUDE.md and `security.md`. *(NFR-05, B-04, B-06)*
 2. **Content.** Home intro, a refreshed About page with experience and current role, Projects with Side Quest only, and the Now page. *(REQ-01, 03, 05, 06, 07)*
 3. **Blog.** Migrate the 10 posts, add the post list, and add redirects for the old page URLs. *(REQ-04)*
 4. **Design and accessibility.** A fresh visual design (workshopped with the owner first), OS-aware theme, typography, accessibility fixes and image optimisation. *(NFR-02, 03, 04, B-07–B-11)*

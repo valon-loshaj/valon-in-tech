@@ -3,23 +3,21 @@
 
 <head>
 	<script>
-		// Immediately set theme before any content loads
+		// Set the theme before first paint to avoid a flash of the wrong theme.
+		// Must stay above the CSP meta tag: a meta CSP only applies to what follows it.
 		(function() {
 			const theme = localStorage.getItem('theme') || 'light';
 			document.documentElement.setAttribute('data-theme', theme);
 		})();
 	</script>
 	<title>Portfolio</title>
-	<!-- Add a Content Security Policy that only allows content from the same origin -->
 	<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
-	<!-- Add viewport meta tag to ensure proper rendering on mobile devices -->
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" type="text/css" href="../css/style.css">
-	<link rel="icon" href="../assets/vl-logo.png" type="image/x-icon">
+	<link rel="stylesheet" type="text/css" href="/css/style.css">
+	<link rel="icon" href="/assets/vl-logo.png" type="image/x-icon">
 </head>
 
 <body>
-	<!-- Navigation Panel -->
 	<div id="menuButton">
 		<div></div>
 		<div></div>
@@ -38,18 +36,18 @@
 			<li><a href="https://blog.valonintech.dev">Blog</a></li>
 		</ul>
 	</nav>
-	<!-- Section for Projects -->
+<!-- Section for Projects -->
 	<h2>My Projects</h2>
 	<p class="project-details">Here are a few projects that I've hacked on. Feel free to check them out, or use the
 		link to my GitHub for each project to take a look at the code.
 	</p>
 	<div class="project-card">
-		<img src="../assets/compiler-blog.jpg" alt="Compiler Blog Logo" class="project-image">
+		<img src="/assets/compiler-blog.jpg" alt="Compiler Blog Logo" class="project-image">
 		<div class="project-details">
 			<h2 class="project-title">The .compiler Blog</h2>
 			<p class="project-description">My personal tech blog where I share insights about software development, architecture, and lessons learned from building various projects.</p>
 			<a href="https://github.com/valon-loshaj/compiler-blog" class="project-link" target="_blank">
-				<img src="../assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
+				<img src="/assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
 				The .compiler Blog on GitHub
 			</a>
 			<a href="https://blog.valonintech.dev" class="project-link">
@@ -58,34 +56,34 @@
 		</div>
 	</div>
 	<div class="project-card">
-		<img src="../assets/utter-sense.jpeg" alt="Utter Sense Logo" class="project-image">
+		<img src="/assets/utter-sense.jpeg" alt="Utter Sense Logo" class="project-image">
 		<div class="project-details">
 			<h2 class="project-title">Utter Sense</h2>
 			<p class="project-description">A real-time intelligence tool that listens to voice calls, using cutting-edge vector search to match agent conversations with relevant knowledge articles. Empowers agents with instant, context-aware recommendations for smarter, faster resolutions.</p>
 			<a href="https://github.com/valon-loshaj/utter-sense" class="project-link" target="_blank">
-				<img src="../assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
+				<img src="/assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
 				Utter Sense on GitHub
 			</a>
 		</div>
 	</div>
 	<div class="project-card">
-		<img src="../assets/side-quest.jpeg" alt="Side Quest Logo" class="project-image">
+		<img src="/assets/side-quest.jpeg" alt="Side Quest Logo" class="project-image">
 		<div class="project-details">
 			<h2 class="project-title">Side Quest</h2>
 			<p class="project-description">A task management application with an RPG twist, inspired by nostalgic games. Built with modern web technologies including Next.js, Prisma ORM, and PostgreSQL.</p>
 			<a href="https://github.com/valon-loshaj/side-quest" class="project-link" target="_blank">
-				<img src="../assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
+				<img src="/assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
 				Side Quest on GitHub
 			</a>
 		</div>
 	</div>
 	<div class="project-card">
-		<img src="../assets/js-workshop-logo.png" alt="JS Craftsman's Workshop Logo" class="project-image">
+		<img src="/assets/js-workshop-logo.png" alt="JS Craftsman's Workshop Logo" class="project-image">
 		<div class="project-details">
 			<h2 class="project-title">The JS Craftsman's Workshop</h2>
 			<p class="project-description">An interactive platform for learning JavaScript through hands-on exercises and real-world projects. Features live coding environments and immediate feedback.</p>
 			<a href="https://github.com/valon-loshaj/js-craftsman-workshop" class="project-link" target="_blank">
-				<img src="../assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
+				<img src="/assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
 				JS Craftsman's Workshop on GitHub
 			</a>
 			<a href="https://projects.valonintech.dev/jsCraftsmansWorkshop" class="project-link">
@@ -94,30 +92,31 @@
 		</div>
 	</div>
 	<div class="project-card">
-		<img src="../assets/vl-logo.png" alt="Create SF App Logo" class="project-image">
+		<img src="/assets/vl-logo.png" alt="Create SF App Logo" class="project-image">
 		<div class="project-details">
 			<h2 class="project-title">Create SF App</h2>
 			<p class="project-description">A CLI tool for bootstrapping Salesforce applications with modern development practices and tooling preconfigured. Streamlines the setup of new Salesforce projects.</p>
 			<a href="https://github.com/valon-loshaj/create-sf-app" class="project-link" target="_blank">
-				<img src="../assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
+				<img src="/assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
 				Create SF App on GitHub
 			</a>
 		</div>
 	</div>
+
 	<footer>
 		<h3>Connect With Me</h3>
 		<div class="footer-links">
 			<a href="https://www.linkedin.com/in/valon-loshaj-5496861a7/" target="_blank">
-				<img src="../assets/LinkedIn_icon.svg" alt="LinkedIn Logo" class="small-logo-image">
+				<img src="/assets/LinkedIn_icon.svg" alt="LinkedIn Logo" class="small-logo-image">
 				LinkedIn
 			</a>
 			<a href="https://github.com/valon-loshaj" target="_blank">
-				<img src="../assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
+				<img src="/assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
 				GitHub
 			</a>
 		</div>
 	</footer>
-	<script src="../js/script.js"></script>
+	<script src="/js/script.js"></script>
 </body>
 
 </html>

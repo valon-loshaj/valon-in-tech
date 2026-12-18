@@ -3,23 +3,21 @@
 
 <head>
 	<script>
-		// Immediately set theme before any content loads
+		// Set the theme before first paint to avoid a flash of the wrong theme.
+		// Must stay above the CSP meta tag: a meta CSP only applies to what follows it.
 		(function() {
 			const theme = localStorage.getItem('theme') || 'light';
 			document.documentElement.setAttribute('data-theme', theme);
 		})();
 	</script>
 	<title>About Me</title>
-	<!-- Add a Content Security Policy that only allows content from the same origin -->
 	<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
-	<!-- Add viewport meta tag to ensure proper rendering on mobile devices -->
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" type="text/css" href="../css/style.css">
-	<link rel="icon" href="../assets/vl-logo.png" type="image/x-icon">
+	<link rel="stylesheet" type="text/css" href="/css/style.css">
+	<link rel="icon" href="/assets/vl-logo.png" type="image/x-icon">
 </head>
 
 <body>
-	<!-- Navigation Panel -->
 	<div id="menuButton">
 		<div></div>
 		<div></div>
@@ -38,7 +36,7 @@
 			<li><a href="https://blog.valonintech.dev">Blog</a></li>
 		</ul>
 	</nav>
-	<!-- About Me Section -->
+<!-- About Me Section -->
 	<section id="about-me-section">
 		<h2>About Me</h2>
 		<p>
@@ -57,20 +55,21 @@
 			I'm a big believer in collaboration, open communication, and a kind-hearted approach to everything I do.  If you're interested in the latest in software development, want to swap travel stories, or just chat about the joys (and frustrations!) of woodworking, feel free to reach out!  I'm always excited to connect with fellow tech enthusiasts and learn from others.
 		</p>
 	</section>
+
 	<footer>
 		<h3>Connect With Me</h3>
 		<div class="footer-links">
 			<a href="https://www.linkedin.com/in/valon-loshaj-5496861a7/" target="_blank">
-				<img src="../assets/LinkedIn_icon.svg" alt="LinkedIn Logo" class="small-logo-image">
+				<img src="/assets/LinkedIn_icon.svg" alt="LinkedIn Logo" class="small-logo-image">
 				LinkedIn
 			</a>
 			<a href="https://github.com/valon-loshaj" target="_blank">
-				<img src="../assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
+				<img src="/assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
 				GitHub
 			</a>
 		</div>
 	</footer>
-	<script src="../js/script.js"></script>
+	<script src="/js/script.js"></script>
 </body>
 
 </html>

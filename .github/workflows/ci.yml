@@ -27,4 +27,14 @@ jobs:
           cache: npm
           cache-dependency-path: tools/package-lock.json
       - run: npm ci --ignore-scripts
+      # site/ is generated from src/ and committed (ADR 0004). Rebuild it and fail
+      # if the result differs, so the reviewed HTML is exactly what gets published.
+      - run: npm run build
+      - name: Fail if committed site/ is stale
+        run: |
+          if [ -n "$(git status --porcelain -- ../site)" ]; then
+            git status --short -- ../site
+            echo "::error::site/ is out of date. Run 'npm run build' in tools/ and commit the result."
+            exit 1
+          fi
       - run: npm run check
