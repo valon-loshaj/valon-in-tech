@@ -20,7 +20,7 @@ A trip through the history of computers, all the way down to the circuits. Still
 
 ### Wool (Silo, book 1), by Hugh Howey
 
-My fun read, and an obsessive one. After finishing the latest season of the show I couldn't wait to find out what happens next, so I picked up the books. I'm glad I did: they're about ten times better, with so much more detail. It's the kind of book you fall asleep reading because you just can't put it down. I'm almost done with book 1 and already looking forward to the rest.
+My fun read, and an obsessive one. After finishing the latest season of the show I couldn't wait to find out what happens next, so I picked up the books. I'm glad I did: they're about ten times better, with so much more detail. I genuinely can't put it down. I'm almost done with book 1 and already looking forward to the rest.
 
 ### The Essays of Warren Buffett
 
