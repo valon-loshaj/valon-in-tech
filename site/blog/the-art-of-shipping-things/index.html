@@ -2,19 +2,22 @@
 <html lang="en">
 
 <head>
-	<script>
-		// Set the theme before first paint to avoid a flash of the wrong theme: a saved choice wins,
-		// otherwise follow the OS. Must stay above the CSP meta tag: a meta CSP only applies to what follows it.
-		(function() {
-			var saved = localStorage.getItem('theme');
-			var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-			document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
-		})();
-	</script>
 	<meta charset="utf-8">
+	<script src="/js/theme-init.js"></script>
 	<title>The Art of Shipping Software Projects · Valon Loshaj</title>
-	<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="A guide to shipping software projects effectively">
+	<link rel="canonical" href="https://valonintech.dev/blog/the-art-of-shipping-things/">
+	<meta property="og:site_name" content="Valon Loshaj">
+	<meta property="og:title" content="The Art of Shipping Software Projects">
+	<meta property="og:description" content="A guide to shipping software projects effectively">
+	<meta property="og:url" content="https://valonintech.dev/blog/the-art-of-shipping-things/">
+	<meta property="og:type" content="article">
+	<meta property="og:image" content="https://valonintech.dev/assets/social-card.jpg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="$ whoami: Valon Loshaj, on graph paper">
+	<meta name="twitter:card" content="summary_large_image">
 	<link rel="stylesheet" href="/css/style.css">
 	<link rel="icon" href="/assets/favicon.png" type="image/png">
 	<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">

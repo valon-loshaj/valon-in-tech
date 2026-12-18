@@ -32,6 +32,7 @@ Valon's personal site at `valonintech.dev`. It is a static site: Eleventy render
 - Don't edit `docs/spec/baseline.md`. It is a historical snapshot (fixing a factual error is the only exception).
 - Changes to `netlify.toml`, `.github/` or `.claude/settings.json` affect deploys or the harness. Call them out explicitly in the PR description.
 - Don't add third-party scripts, fonts, CDNs or a root `package.json` without an ADR (see `docs/spec/security.md`).
+- No inline scripts, styles or event handlers: the CSP in `netlify.toml` blocks them (ADR 0005). Use files in `src/js/` and `src/css/`.
 - Anything in `src/` that ends up in `site/` is public. Keep notes, drafts and tooling out of `src/`.
 - Keep it simple. This is a small personal site, so prefer the smallest change that meets the requirement.
 

@@ -29,7 +29,7 @@
 | NFR-04 | Fast and lean. No third-party runtime scripts, fonts or trackers, and images are optimised. | B-07, B-11 |
 | NFR-05 | Simple to maintain. Shared layout isn't copy-pasted, and adding a post, project or Now update takes one small change. | B-04 |
 | NFR-06 | Stability first. Experiments never ship on the main site. | |
-| NFR-07 | Basic metadata on every page: description, social preview and canonical URL. | B-10 |
+| NFR-07 | Basic metadata on every page: description, social preview and canonical URL. | B-10. Site-wide values live in `src/_data/site.json`. A page's description comes from its `description` front matter, then a post's `subtitle`, then the site default. The preview image is `src/assets/social-card.jpg`. |
 
 ## Decided
 

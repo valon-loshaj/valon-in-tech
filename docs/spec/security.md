@@ -33,9 +33,11 @@ Status: ✅ in place · ⏳ owner to do · 🔜 planned
 **Site**
 - ✅ Only `site/` is published.
 - ✅ No third-party scripts, styles or fonts.
-- 🔜 Move the CSP and security headers from the `<meta>` tag into real HTTP headers in `netlify.toml` (B-02): CSP, HSTS, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, `frame-ancestors`. The inline theme script needs a hash or has to move into a file first.
+- ✅ Security headers are sent from `netlify.toml` for every path (ADR 0005, B-02). A strict CSP (`default-src 'none'`, only the site's own scripts, styles and images, `frame-ancestors 'none'`), plus `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy` and `Cross-Origin-Opener-Policy`. HSTS stays at Netlify's default.
+- ✅ No inline scripts, styles or event handlers. The CSP blocks them.
 
 ## Rules for changes
 
 - Never add a build command, a root `package.json`, or third-party runtime code without an ADR.
+- Never add inline `<script>`, `style=` or `on*=` attributes. Put scripts in `src/js/` and styles in `src/css/`.
 - Changes to `netlify.toml`, `.github/` or `.claude/settings.json` need extra care in review, because they change how the site is built or how changes get made.
