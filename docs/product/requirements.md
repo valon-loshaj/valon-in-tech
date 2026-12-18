@@ -13,8 +13,8 @@
 | REQ-01 | The home page opens with a personal, welcoming intro in Valon's own voice: what the site is, life and interests outside work, roots in Kosovo and the grit that came from them, and an invitation to think. The heading is just the name, with no job-title tagline. | Copy in `copy/home.md`. Fixes B-14. |
 | REQ-02 | The site conveys independent, critical, human-centred thinking through its content and craft, without explicit slogans. | A tone guide for all copy. Reviewed by the owner on every content PR. |
 | REQ-03 | The About page tells Valon's story and covers the current role (software engineer at Salesforce). | Replaces the outdated consultancy copy. |
-| REQ-04 | The blog lives on `valonintech.dev`. Posts are readable here, and existing links to `blog.valonintech.dev` keep working through redirects. | 10 existing Markdown posts. See ADR 0004 (proposed). |
-| REQ-05 | Projects are hand-curated, and each one has a short write-up. The JS Craftsman's Workshop is removed because it is being shut down. | *(proposed)* Each write-up covers why it was built and what was learned, which supports REQ-02. |
+| REQ-04 | The blog lives on `valonintech.dev`. Posts are readable here, and existing links to `blog.valonintech.dev` keep working through redirects. | 10 existing Markdown posts, dated by their front matter. ADR 0004. The stand-alone blog site is retired after migration. |
+| REQ-05 | Projects are hand-curated, and each one has a short write-up. For now only Side Quest is listed; the owner will refresh the list with new work. | *(proposed)* Each write-up covers why it was built and what was learned, which supports REQ-02. |
 | REQ-06 | A Now page shows what Valon is currently focused on, reading or thinking about, with a "last updated" date. | |
 | REQ-07 | A recruiter can find the current role, an experience summary and LinkedIn within one click of the home page. These are secondary in the layout. | |
 | REQ-08 | Visitors contact Valon through LinkedIn or GitHub. There is no form or public email. | |
@@ -33,6 +33,5 @@
 
 ## Open questions
 
-1. **Blog subdomain hosting (REQ-04).** Is `blog.valonintech.dev` its own Netlify site? Redirecting it means pointing that subdomain at this site.
-2. **Post dates (REQ-04).** The blog's index and some posts' front matter disagree. For example, "Building utter-sense, week 1" is dated 2024-01-10 in its front matter but 2025-01-10 on the index. Which is right?
-3. **Project list (REQ-05).** Should Clanchor, the subject of the latest post, be added? Do the remaining four stay?
+1. **Old blog links (REQ-04).** After the stand-alone blog is retired, should `blog.valonintech.dev` become a domain alias of this site so old links redirect? Recommended: yes. Otherwise every shared link to a post breaks.
+2. **Visual direction.** Keep the current look and clean it up, or do a fresh visual design? This decides delivery step 4 in `docs/spec/architecture.md`.

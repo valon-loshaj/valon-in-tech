@@ -1,6 +1,6 @@
 # 0004. How blog posts are authored and turned into pages
 
-- **Status:** proposed
+- **Status:** accepted
 - **Date:** 2026-12-18
 - **Relates to:** REQ-04, NFR-01, NFR-04, NFR-05, B-04
 
@@ -29,12 +29,13 @@ The current site has no build step, and Netlify only serves files (ADR 0002, `se
    - Pros: Netlify stays a plain file host with no build. The exact HTML that will go live shows up in the PR diff. Templates fix the layout duplication across all pages.
    - Cons: generated files are committed to git, and you need to run one command before committing.
 
-## Recommendation
+## Decision
 
-Option 3. It keeps the attack surface at deploy time at zero, and the human reviewing a PR sees exactly what will be published. Both fit the vision's "stability first" and "human-gated publishing". Eleventy is mature, has no client-side JS, and is only a dev-time dependency.
+Option 3, accepted by the owner. It keeps the attack surface at deploy time at zero, and the human reviewing a PR sees exactly what will be published. Both fit the vision's "stability first" and "human-gated publishing". Eleventy is mature, has no client-side JS, and is only a dev-time dependency.
 
-## Consequences (if accepted)
+## Consequences
 
 - New `content/` folder holding the source for posts, projects and the Now page. `site/` becomes generated output.
 - CLAUDE.md, `security.md` and the CI workflow need updating: "edit `content/` and templates, then run the build".
-- Redirects from `blog.valonintech.dev/posts/<slug>` (and `/<slug>`) to `valonintech.dev/blog/<slug>` go in `netlify.toml`. That needs the blog subdomain to point at this Netlify site.
+- Post dates come from each post's front matter. The old blog index's dates were wrong.
+- Redirects from `blog.valonintech.dev/posts/<slug>` (and `/<slug>`) to `valonintech.dev/blog/<slug>` go in `netlify.toml`. They only take effect once the stand-alone blog site is retired and `blog.valonintech.dev` is added as a domain alias on this Netlify site.
