@@ -1,6 +1,7 @@
 ---
 layout: page.njk
 title: Now
+description: What I'm learning, reading and training for right now.
 prompt: cat ~/now.md
 permalink: /now/
 ---
