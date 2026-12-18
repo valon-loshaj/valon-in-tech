@@ -1,6 +1,6 @@
 ---
 title: "Getting 'Unconfused' on React with TypeScript"
-date: "2024-01-31"
+date: "2023-12-19"
 subtitle: "A practical guide to React and TypeScript integration"
 ---
 

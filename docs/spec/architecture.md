@@ -58,7 +58,7 @@ Each step is its own PR, previewed and published separately.
 
 1. ✅ **Foundation.** Add Eleventy and move the sources to `src/`, with shared layout templates. The site looks the same as before. Add the CI drift check and update CLAUDE.md and `security.md`. *(NFR-05, B-04, B-06)*
 2. ✅ **Content.** Home intro, retire the About page, Projects with Side Quest only, the Now page, nav `Home · Now · Blog · Projects`, and redirects for the old page URLs. *(REQ-01, 03, 05, 06, 07)*
-3. ✅ **Blog.** Migrate the 10 posts and add the post list at `/blog/`. *(REQ-04)*
+3. ✅ **Blog.** Migrate the 9 listed posts and add the post list at `/blog/`. *(REQ-04)*
 4. **Design and accessibility.** A fresh visual design (workshopped with the owner first), OS-aware theme, typography, accessibility fixes and image optimisation. *(NFR-02, 03, 04, B-07–B-11)*
 5. **Hardening.** Move the CSP and other security headers into `netlify.toml`, and add page metadata. *(NFR-07, B-02, B-10)*
 6. **After launch.** Retire the stand-alone blog and alias `blog.valonintech.dev` here for the redirects.

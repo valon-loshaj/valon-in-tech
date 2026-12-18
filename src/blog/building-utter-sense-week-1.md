@@ -1,6 +1,6 @@
 ---
 title: "Building utter-sense: A Week of RAG Pipeline Adventures in Salesforce"
-date: "2024-01-10"
+date: "2025-01-10"
 subtitle: "Exploring RAG pipelines & Salesforce's AI Capabilities to Build a Smart Call Center Assistant"
 ---
 

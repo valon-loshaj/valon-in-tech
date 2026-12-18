@@ -1,6 +1,6 @@
 ---
 title: "The Art of Shipping Software Projects"
-date: "2024-01-06"
+date: "2025-01-06"
 subtitle: "A guide to shipping software projects effectively"
 ---
 ## Introduction

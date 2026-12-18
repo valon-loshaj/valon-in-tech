@@ -1,6 +1,6 @@
 ---
 title: "Building utter-sense: The Pivot"
-date: "2024-02-07"
+date: "2025-02-07"
 subtitle: "Making a pivot to explore browser-based audio handling while maintaining the project's practical utility"
 ---
 

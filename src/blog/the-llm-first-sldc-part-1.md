@@ -1,6 +1,6 @@
 ---
 title: "The LLM First SDLC - Part 1: A New Approach to Problem Identification"
-date: "2024-01-17"
+date: "2025-01-17"
 subtitle: "Rethinking how we find, analyze and prioritize problems to solve."
 ---
 
