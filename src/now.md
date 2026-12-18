@@ -12,7 +12,7 @@ What I'm learning, reading and training for right now.
 
 ## Learning: Rust
 
-Rust is my holiday tinker project, and my first time working with it, professionally or personally. I'm working through the Rust book and going old school: chiselling out the code by hand to really understand the language's nuances, the data structures and algorithms you can build with it, and, yes, the borrow checker, which I'm actually looking forward to. I'll still turn to AI when I get stuck, but as a mentor: to quiz myself, check that the concepts are sinking in, and find the gaps in what I know.
+Rust is my holiday tinker project, and my first time working with it, professionally or personally. I'm working through the Rust book (which is a fantastic piece of technical writing btw). I’m starting by learning it “old-school”, chiselling out the code by hand to really understand the language's nuances, the data structures and algorithms you can build with it, and, yes, the borrow checker. AI has been great for testing my knowledge and finding gaps in my understanding through quizzes. It’s also a great tool for getting unstuck after spending a long time on something that’s turned into a blocker.
 
 ## Running: a 10K in February
 
@@ -26,12 +26,12 @@ A re-read, and a technical one. Every pass brings back ideas that aren't always 
 
 ### Code: The Hidden Language of Computer Hardware and Software, by Charles Petzold
 
-A trip through the history of computers, all the way down to the circuits. Still technical, but lighter than DDIA. What I love most is how Petzold explains deeply technical topics in plain, everyday terms. That's a craft I'm always trying to get better at. Highly recommend.
+This book has been a fun trip through the history of computers, all the way down to the circuits. Still technical, but lighter than DDIA. What I love most is how Petzold explains deeply technical topics in plain, everyday terms. That's a craft I'm always trying to get better at. Highly recommend.
 
 ### Wool (Silo, book 1), by Hugh Howey
 
-My fun read, and an obsessive one. After finishing the latest season of the show I couldn't wait to find out what happens next, so I picked up the books. I'm glad I did: they're about ten times better, with so much more detail. I genuinely can't put it down. I'm almost done with book 1 and already looking forward to the rest.
+My fun read, and an obsessive one. After finishing the latest season of the show I couldn't wait to find out what happens next, so I picked up the books. I'm glad I did because IMO they're about ten times better than the show, with so much more detail. I genuinely can't put it down. I'm almost done with book 1 and already looking forward to the rest.
 
 ### The Essays of Warren Buffett
 
-I just cracked the cover on this one. I've always admired Buffett, and Charlie Munger, as practical, pragmatic and grounded minds, and I've followed a lot of their principles. He passed away earlier this year, and I'm looking forward to spending time with his older writing. Like Petzold, he had a gift for explaining complex topics in plain terms, and he was a phenomenal teacher of finance and of good life lessons in general.
+I just cracked the cover on this one. I've always admired Buffett, and Charlie Munger, as practical, pragmatic and grounded minds, and I've followed a lot of their principles. Warren sadly passed away this year, and I'm looking forward to spending time with his older writing. Like Petzold, he had a gift for explaining complex topics in plain terms, and he was a phenomenal teacher of finance and of good life lessons in general.
