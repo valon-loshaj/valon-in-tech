@@ -37,4 +37,4 @@ Valon's personal site at `valonintech.dev`. It is static HTML, CSS and JS with n
 ## Current state
 
 - The redesign is in progress. Known issues from the baseline are tracked as `B-xx` in `docs/spec/baseline.md`. Reference them in PRs and ADRs.
-- `docs/product/vision.md` has open questions that the owner still needs to answer. Don't assume answers to them.
+- `docs/product/vision.md` is accepted. `docs/product/requirements.md` (REQ-xx and NFR-xx) is in draft, and its open questions are the owner's to answer. Don't assume answers to them.
