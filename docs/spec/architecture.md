@@ -1,6 +1,6 @@
 # Architecture spec (target)
 
-**Status:** draft. This is the target state for the redesign. `baseline.md` describes where we started.
+**Status:** current. The redesign's delivery plan (below) is complete. `baseline.md` describes where we started.
 
 ## Overview
 
@@ -61,4 +61,4 @@ Each step is its own PR, previewed and published separately.
 3. ✅ **Blog.** Migrate the 9 listed posts and add the post list at `/blog/`. *(REQ-04)*
 4. ✅ **Design and accessibility.** A fresh visual design (workshopped with the owner first, see `design.md`), OS-aware theme, typography, accessibility fixes and image optimisation. *(NFR-02, 03, 04, B-07–B-11)*
 5. ✅ **Hardening.** Move the CSP and other security headers into `netlify.toml`, and add page metadata. *(NFR-07, B-02, B-10)*
-6. **After launch.** Retire the stand-alone blog and alias `blog.valonintech.dev` here. The redirect rules are in `netlify.toml`; the owner moves the domain from the old Netlify site to this one, then shuts the old site down.
+6. ✅ **After launch.** Retire the stand-alone blog and alias `blog.valonintech.dev` here. The redirect rules are in `netlify.toml`. `blog.valonintech.dev` is a domain alias of this site, and old post links redirect (verified 2026-12-18).

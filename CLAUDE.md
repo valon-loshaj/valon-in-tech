@@ -38,5 +38,5 @@ Valon's personal site at `valonintech.dev`. It is a static site: Eleventy render
 
 ## Current state
 
-- The redesign is in progress. Known issues from the baseline are tracked as `B-xx` in `docs/spec/baseline.md`. Reference them in PRs and ADRs.
+- The redesign is complete (all six steps in `docs/spec/architecture.md`). `docs/spec/design.md` describes the visual design, so follow it for any UI change. Baseline issues are tracked as `B-xx` in `docs/spec/baseline.md`; reference any that are still open in PRs and ADRs.
 - `docs/product/vision.md` is accepted. `docs/product/requirements.md` (REQ-xx and NFR-xx) is in draft, and its open questions are the owner's to answer. Don't assume answers to them.
