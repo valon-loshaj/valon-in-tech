@@ -437,3 +437,37 @@ footer {
 .page h3 {
 	margin-bottom: 0.5rem;
 }
+
+/* Blog list and posts. Also interim until step 4. */
+.post-list {
+	list-style: none;
+	padding: 0;
+}
+
+.post-list li {
+	margin-bottom: 1.5rem;
+}
+
+.post-list p {
+	margin: 0.25rem 0 0;
+}
+
+/* Clear the theme and menu buttons, which sit absolutely at the top right. */
+.page article header {
+	padding-top: 2.5rem;
+}
+
+.post-list time,
+.page article header time {
+	display: block;
+	font-size: 0.9rem;
+	opacity: 0.8;
+}
+
+.page pre {
+	overflow-x: auto;
+}
+
+[data-theme="dark"] .page a {
+	color: #8ab4f8;
+}

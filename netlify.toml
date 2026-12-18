@@ -16,8 +16,7 @@
   to = "/projects/"
   status = 301
 
-# Temporary until the blog moves here (step 3), then it becomes /blog/.
 [[redirects]]
   from = "/pages/blog.html"
-  to = "https://blog.valonintech.dev"
-  status = 302
+  to = "/blog/"
+  status = 301

@@ -1,6 +1,6 @@
 ---
 layout: page.njk
-title: "Now · Valon Loshaj"
+title: Now
 showMenu: true
 permalink: /now/
 ---

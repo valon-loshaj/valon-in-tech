@@ -10,7 +10,7 @@
 			document.documentElement.setAttribute('data-theme', theme);
 		})();
 	</script>
-	<title>{{ title }}</title>
+	<title>{% if title %}{{ title }} · {% endif %}Valon Loshaj</title>
 	<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="stylesheet" type="text/css" href="/css/style.css">
@@ -35,7 +35,7 @@
 		<ul class="menu-hidden" id="menu">
 			<li><a href="/">Home</a></li>
 			<li><a href="/now/">Now</a></li>
-			<li><a href="https://blog.valonintech.dev">Blog</a></li>
+			<li><a href="/blog/">Blog</a></li>
 			<li><a href="/projects/">Projects</a></li>
 		</ul>
 	</nav>
