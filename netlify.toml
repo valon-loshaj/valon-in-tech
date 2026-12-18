@@ -4,3 +4,20 @@
 # docs/decisions/0002-manual-publish-gate.md), not here.
 [build]
   publish = "site"
+
+# Old page URLs (baseline) -> new locations. See docs/spec/architecture.md.
+[[redirects]]
+  from = "/pages/about-me.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/portfolio.html"
+  to = "/projects/"
+  status = 301
+
+# Temporary until the blog moves here (step 3), then it becomes /blog/.
+[[redirects]]
+  from = "/pages/blog.html"
+  to = "https://blog.valonintech.dev"
+  status = 302

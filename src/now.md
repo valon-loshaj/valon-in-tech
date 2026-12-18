@@ -1,14 +1,24 @@
-# Now page copy
-
-**Status:** draft. Written from the owner's notes and awaiting owner approval. This is the source copy for REQ-06.
-
 ---
-
+layout: page.njk
+title: "Now · Valon Loshaj"
+showMenu: true
+permalink: /now/
+---
 # Now
 
 *Last updated: December 2026*
 
-What's on my nightstand, and on my mind, right now.
+What I'm learning, reading and training for right now.
+
+## Learning: Rust
+
+Rust is my holiday tinker project, and my first time working with it, professionally or personally. I'm working through the Rust book and going old school: chiselling out the code by hand to really understand the language's nuances, the data structures and algorithms you can build with it, and, yes, the borrow checker, which I'm actually looking forward to. I'll still turn to AI when I get stuck, but as a mentor: to quiz myself, check that the concepts are sinking in, and find the gaps in what I know.
+
+## Running: a 10K in February
+
+I'm three weeks into training for a Valentine's Day 10K in Hoboken this February. This time I had my AI assistant build me a tracking app that gamifies my training plan, which has made the routine a lot of fun. I'm planning to share it here in the coming weeks.
+
+## Reading
 
 ### Designing Data-Intensive Applications (2nd edition), by Martin Kleppmann
 

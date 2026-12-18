@@ -10,13 +10,13 @@
 
 | ID | Requirement | Notes |
 |---|---|---|
-| REQ-01 | The home page opens with a personal, welcoming intro in Valon's own voice: what the site is, life and interests outside work, roots in Kosovo and the grit that came from them, and an invitation to think. The heading is just the name, with no job-title tagline. | Copy in `copy/home.md`. Fixes B-14. |
+| REQ-01 | The home page opens with a personal, welcoming intro in Valon's own voice: what the site is, life and interests outside work, roots in Kosovo and the grit that came from them, and an invitation to think. The heading is just the name, with no job-title tagline. | Owner-written copy lives in `src/index.njk`. Fixes B-14. |
 | REQ-02 | The site conveys independent, critical, human-centred thinking through its content and craft, without explicit slogans. | A tone guide for all copy. Reviewed by the owner on every content PR. |
-| REQ-03 | The About page tells Valon's story and covers the current role (software engineer at Salesforce). | Replaces the outdated consultancy copy. |
+| REQ-03 | ~~About page~~ **Retired.** The home intro is the about. The old About URL redirects to `/`. The page can come back later if it's needed. | Owner decision, 2026-12-18 |
 | REQ-04 | The blog lives on `valonintech.dev`. Posts are readable here, and existing links to `blog.valonintech.dev` keep working through redirects. | 10 existing Markdown posts, dated by their front matter. ADR 0004. The stand-alone blog site is retired after migration, and `blog.valonintech.dev` becomes an alias of this site so old links redirect. |
 | REQ-05 | Projects are hand-curated, and each one has a short write-up. For now only Side Quest is listed; the owner will refresh the list with new work. | *(proposed)* Each write-up covers why it was built and what was learned, which supports REQ-02. |
-| REQ-06 | A Now page shows what Valon is currently focused on, reading or thinking about, with a "last updated" date. | |
-| REQ-07 | A recruiter can find the current role, an experience summary and LinkedIn within one click of the home page. These are secondary in the layout. | |
+| REQ-06 | A Now page covers what Valon is currently learning, reading and training for, with a "last updated" date. | Copy lives in `src/now.md`. Update the date with each change. |
+| REQ-07 | A recruiter can reach LinkedIn (role and experience) in one click from every page. This is secondary in the layout. | Footer link |
 | REQ-08 | Visitors contact Valon through LinkedIn or GitHub. There is no form or public email. | |
 
 ## Quality
