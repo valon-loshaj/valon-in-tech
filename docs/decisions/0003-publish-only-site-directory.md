@@ -1,6 +1,6 @@
 # 0003. Publish only `site/`, and keep tooling and docs out of it
 
-- **Status:** accepted
+- **Status:** accepted (amended by 0004: `site/` is now generated from `src/`)
 - **Date:** 2026-12-18
 - **Relates to:** B-01, B-12
 

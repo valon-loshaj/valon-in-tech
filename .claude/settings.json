@@ -2,6 +2,7 @@
   "permissions": {
     "allow": [
       "Bash(npm ci --ignore-scripts)",
+      "Bash(npm run build)",
       "Bash(npm run check)",
       "Bash(npm run check:html)",
       "Bash(npm run check:links)"
@@ -15,6 +16,7 @@
       "Edit(**/docs/spec/baseline.md)"
     ],
     "deny": [
+      "Edit(**/site/**)",
       "Bash(git push origin main)",
       "Bash(git push origin main *)",
       "Bash(git push origin HEAD:main)",

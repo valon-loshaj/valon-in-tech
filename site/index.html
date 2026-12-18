@@ -3,30 +3,28 @@
 
 <head>
 	<script>
-		// Immediately set theme before any content loads
+		// Set the theme before first paint to avoid a flash of the wrong theme.
+		// Must stay above the CSP meta tag: a meta CSP only applies to what follows it.
 		(function() {
 			const theme = localStorage.getItem('theme') || 'light';
 			document.documentElement.setAttribute('data-theme', theme);
 		})();
 	</script>
-	<title>Welcome to Valon Loshaj's Personal Website!</title>
-	<!-- Add a Content Security Policy that only allows content from the same origin -->
+	<title>Welcome to Valon Loshaj&#39;s Personal Website!</title>
 	<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
-	<!-- Add viewport meta tag to ensure proper rendering on mobile devices -->
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" type="text/css" href="../css/style.css">
-	<link rel="icon" href="assets/vl-logo.png" type="image/x-icon">
+	<link rel="stylesheet" type="text/css" href="/css/style.css">
+	<link rel="icon" href="/assets/vl-logo.png" type="image/x-icon">
 </head>
 
 <body>
-	<!-- Homepage with Introduction and main navigation elements-->
 	<button type="button" id="themeToggle" aria-label="Toggle dark mode">
 		<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
 			<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
 		</svg>
 	</button>
 	<section id="homepage">
-		<img class="profile-picture" src="../assets/profile-picture.jpeg" alt="Valon Loshaj Profile Picture"
+		<img class="profile-picture" src="/assets/profile-picture.jpeg" alt="Valon Loshaj Profile Picture"
 			profile-picture>
 		<div id="title-header">
 			<h1>Valon Loshaj</h1>
@@ -39,10 +37,10 @@
 			building and shipping technical solutions for a large, multi-national consultancy.
 		</p>
 		<div class="vertical-elements">
-			<a href="../pages/about-me.html" id="about-me">
+			<a href="/pages/about-me.html" id="about-me">
 				<h3>About Me</h3>
 			</a>
-			<a href="../pages/portfolio.html" id="portfolio">
+			<a href="/pages/portfolio.html" id="portfolio">
 				<h3>Projects</h3>
 			</a>
 			<a href="https://blog.valonintech.dev" id="blog">
@@ -50,20 +48,21 @@
 			</a>
 		</div>
 	</section>
+
 	<footer>
 		<h3>Connect With Me</h3>
 		<div class="footer-links">
 			<a href="https://www.linkedin.com/in/valon-loshaj-5496861a7/" target="_blank">
-				<img src="assets/LinkedIn_icon.svg" alt="LinkedIn Logo" class="small-logo-image">
+				<img src="/assets/LinkedIn_icon.svg" alt="LinkedIn Logo" class="small-logo-image">
 				LinkedIn
 			</a>
 			<a href="https://github.com/valon-loshaj" target="_blank">
-				<img src="assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
+				<img src="/assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
 				GitHub
 			</a>
 		</div>
 	</footer>
-	<script src="../js/script.js"></script>
+	<script src="/js/script.js"></script>
 </body>
 
 </html>

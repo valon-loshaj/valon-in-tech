@@ -2,7 +2,7 @@
 
 Source for [valonintech.dev](https://valonintech.dev), Valon Loshaj's personal site.
 
-It's plain HTML, CSS and JS in `site/`, hosted on Netlify. Every production publish is a manual approval in Netlify; merging to `main` alone doesn't change the live site.
+Source lives in `src/` and is rendered by Eleventy into `site/`, which is committed and hosted on Netlify. Every production publish is a manual approval in Netlify; merging to `main` alone doesn't change the live site.
 
 - **How to work in this repo:** [`CLAUDE.md`](CLAUDE.md). It's written for Claude but applies to people too.
 - **Why the site exists:** [`docs/product/`](docs/product/)
@@ -12,6 +12,8 @@ It's plain HTML, CSS and JS in `site/`, hosted on Netlify. Every production publ
 ## Local dev
 
 ```sh
-python3 -m http.server -d site 8000            # preview at http://localhost:8000
-cd tools && npm ci --ignore-scripts && npm run check   # HTML + link checks
+cd tools && npm ci --ignore-scripts
+npm run build    # render ../src into ../site (commit the result)
+npm run check    # HTML + link checks
+python3 -m http.server -d ../site 8000   # preview at http://localhost:8000
 ```

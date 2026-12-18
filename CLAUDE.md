@@ -1,16 +1,17 @@
 # CLAUDE.md
 
-Valon's personal site at `valonintech.dev`. It is static HTML, CSS and JS with no framework and no build step. It's hosted on Netlify, and every production publish is a manual click by the owner.
+Valon's personal site at `valonintech.dev`. It is a static site: Eleventy renders `src/` into `site/` locally, the generated `site/` is committed, and Netlify serves it as plain files with no build on their side. Every production publish is a manual click by the owner.
 
 ## Repo map
 
 | Path | What it is | Deployed? |
 |---|---|---|
-| `site/` | The website. This is the web root, so `site/index.html` is `/`. | **Yes** (only this) |
+| `src/` | **Source** for the site: templates (`_includes/`), pages, CSS, JS, images. Edit here. | No |
+| `site/` | **Generated** web root, built from `src/`. Never edit it by hand. | **Yes** (only this) |
 | `docs/product/` | **Why**: vision, audience, requirements | No |
 | `docs/spec/` | **What/how**: technical specs. `baseline.md` is a frozen as-is snapshot. | No |
 | `docs/decisions/` | ADRs, one per real choice. Copy `0000-template.md`. | No |
-| `tools/` | Dev-only checks (HTML validation, link check) | No |
+| `tools/` | Dev-only build (Eleventy) and checks (HTML validation, link check) | No |
 | `netlify.toml` | Netlify build config (`publish = "site"`) | Config |
 | `.github/` | CI workflow and PR template | No |
 
@@ -19,9 +20,9 @@ Valon's personal site at `valonintech.dev`. It is static HTML, CSS and JS with n
 1. **Start from the why.** Find the requirement in `docs/product/`, or add it there, before writing code. If the request has no clear purpose, ask.
 2. **Decide.** If there's more than one reasonable approach (stack, structure, a new dependency, anything security-related), write an ADR in `docs/decisions/` and get the owner's agreement before implementing.
 3. **Spec.** Update the relevant file in `docs/spec/` so it describes the new state.
-4. **Implement** in `site/`, following the existing conventions.
+4. **Implement** in `src/`, following the existing conventions. Then run `cd tools && npm run build` and commit the regenerated `site/` together with the source change. CI fails if they don't match.
 5. **Verify.**
-   - Run `cd tools && npm ci --ignore-scripts && npm run check`.
+   - Run `cd tools && npm ci --ignore-scripts && npm run build && npm run check`.
    - For visual or behaviour changes, serve with `python3 -m http.server -d site 8000` and check the result in a browser, in both light and dark themes and at mobile width.
 6. **PR.** Open a PR from a feature branch and fill in the template. The owner merges, then publishes manually in Netlify after checking the deploy preview.
 
@@ -31,10 +32,10 @@ Valon's personal site at `valonintech.dev`. It is static HTML, CSS and JS with n
 - Don't edit `docs/spec/baseline.md`. It is a historical snapshot (fixing a factual error is the only exception).
 - Changes to `netlify.toml`, `.github/` or `.claude/settings.json` affect deploys or the harness. Call them out explicitly in the PR description.
 - Don't add third-party scripts, fonts, CDNs or a root `package.json` without an ADR (see `docs/spec/security.md`).
-- Anything served from `site/` is public. Keep notes, drafts and tooling out of it.
+- Anything in `src/` that ends up in `site/` is public. Keep notes, drafts and tooling out of `src/`.
 - Keep it simple. This is a small personal site, so prefer the smallest change that meets the requirement.
 
 ## Current state
 
 - The redesign is in progress. Known issues from the baseline are tracked as `B-xx` in `docs/spec/baseline.md`. Reference them in PRs and ADRs.
-- `docs/product/vision.md` has open questions that the owner still needs to answer. Don't assume answers to them.
+- `docs/product/vision.md` is accepted. `docs/product/requirements.md` (REQ-xx and NFR-xx) is in draft, and its open questions are the owner's to answer. Don't assume answers to them.

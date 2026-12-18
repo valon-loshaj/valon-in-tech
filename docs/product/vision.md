@@ -1,39 +1,36 @@
 # Product vision
 
-**Status:** draft. It records the site's current intent, taken from the README and the site copy at baseline (`a39f426`). We'll rewrite it during the redesign. Technical detail lives in `docs/spec/`, not here.
+**Status:** accepted (2026-12-18). This is the "why" for the redesign. Requirements are in `requirements.md`, and technical detail lives in `docs/spec/`.
 
-## Purpose (as-is)
+## Purpose
 
-Valon's personal site. Per the original README, it should be:
+`valonintech.dev` is Valon's professional home on the web. It should show who Valon is as an engineer and a person: someone passionate about technology, engineering and critical thinking.
 
-1. **An introduction**: who Valon is and what Valon does.
-2. **A jumping-off point** to Valon's projects and blog.
-3. **A way to get in touch.**
-4. **A playground**: somewhere to try out things Valon sees elsewhere on the web.
+## The impression it should leave
 
-## Principles (as-is)
+Visitors should come away feeling that Valon **thinks independently and values human judgement**. Valon is "pro-human": not anti-AI, but an advocate for people exercising their own critical thinking.
 
-- Minimal, "without too many bells and whistles".
-- Plain HTML, CSS and JS with no framework, which keeps the core site cheap and simple to host.
-- Larger features (blog, projects) were planned as separate apps on subdomains, rather than growing this repo.
+This must come through **implicitly**, from the writing, the way projects are explained, what's on the Now page, and the care in the craft. It should not come from slogans or explicit statements about it.
 
-## Audience (inferred, needs confirmation)
+## Who it's for
 
-- Hiring managers and recruiters.
-- Peers and potential collaborators.
-- Readers arriving from the blog or GitHub.
+1. **Primary: anyone getting to know Valon professionally**, whether peers, collaborators, readers or the curious. The site leads with personality and thinking, not a résumé.
+2. **Secondary: recruiters and hiring managers.** The information they need (current role, experience, LinkedIn) is easy to find but isn't the centre of the site.
 
-## Constraints
+## Voice
 
-- **Publishing needs explicit human approval.** No change goes live without the owner manually publishing it in Netlify, even if the GitHub account is compromised. This requirement is non-negotiable.
-- Hosting stays cheap: the Netlify free tier has been enough so far.
+Personal, not stuffy. It should introduce Valon as a tinkerer, critical thinker, technology-curious person, reader and runner, for whom software engineering is the day job (currently at Salesforce). Valon is originally from Kosovo and lives in the NYC tri-state area. The exact headline is still to be workshopped.
 
-## Open questions for the redesign
+## Principles
 
-1. Who is the primary audience, and what should they do after landing?
-2. How should Valon be positioned (title, focus areas)? Known: Valon is now a software engineer at Salesforce, and the consultancy copy is outdated (B-14).
-3. Where does the blog live: on the subdomain, integrated here, or just linked out?
-4. What is the source of truth for projects: hand-curated, or pulled from GitHub?
-5. How should people get in touch: LinkedIn and GitHub only, or also email or a form?
-6. Does the "playground" goal still apply, and how do we balance it against stability?
-7. Is anything wanted beyond today's pages (resume/CV, talks, now page, analytics)?
+- **Stability first.** The main site stays simple, polished and reliable. Experiments happen elsewhere, never on the main site.
+- **One home.** Everything lives under `valonintech.dev`, including the blog. No separate sites to maintain.
+- **Minimal and fast.** No bells and whistles, and no third-party runtime code.
+- **Human-gated publishing.** No change goes live without the owner explicitly publishing it in Netlify (ADR 0002).
+
+## Non-goals
+
+- A résumé-first or recruiter-first site.
+- A playground for trying new tech on the live site.
+- Contact forms or a public email address. Contact is through LinkedIn and GitHub.
+- Analytics and tracking.
