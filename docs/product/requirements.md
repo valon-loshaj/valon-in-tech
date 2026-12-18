@@ -33,6 +33,5 @@
 
 ## Open questions
 
-1. **Intro copy (REQ-01).** The owner has written it. Light edits are pending approval.
-2. **Blog migration (REQ-04).** How many posts exist in `compiler-blog`, and in what format (MD or MDX)? Is anything there worth keeping as-is (URLs, comments, RSS)? Should new posts be written in Markdown in this repo?
-3. **Project list (REQ-05).** Which projects stay, and is the JS Craftsman's Workshop at `projects.valonintech.dev` still live?
+1. **Blog migration (REQ-04).** How many posts exist in `compiler-blog`, and in what format (MD or MDX)? Is anything there worth keeping as-is (URLs, comments, RSS)? Should new posts be written in Markdown in this repo?
+2. **Project list (REQ-05).** Which projects stay, and is the JS Craftsman's Workshop at `projects.valonintech.dev` still live?
