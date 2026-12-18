@@ -19,13 +19,14 @@ Status: ✅ in place · ⏳ owner to do · 🔜 planned
 **Deploy and accounts**
 - ✅ Netlify production deploys are locked; each publish is manual.
 - ✅ Netlify login is separate from GitHub.
-- ⏳ 2FA or a passkey on the Netlify account.
+- ✅ 2FA on the Netlify account.
 - ⏳ 2FA or a passkey on the email account behind it.
-- ⏳ Netlify deploy notifications (email) for every production build, so a surprise build is noticed.
+- ✅ Netlify deploy notifications, so a surprise build is noticed.
 - ✅ Deploy previews are enabled for PRs.
 
 **GitHub**
-- ⏳ Ruleset on `main`: require a PR, require the CI `check` job to pass, block force-push and deletion.
+- ✅ Ruleset "Lockdown main" on `main`.
+- ⏳ Add the CI `check` job as a required status check to that ruleset (Require status checks to pass → Add checks → `check`). It only appears after CI has run once.
 - ⏳ 2FA or a passkey on the account. Review authorised OAuth apps, PATs and SSH keys.
 - ✅ CI runs with a read-only token and SHA-pinned actions.
 
