@@ -1,0 +1,14 @@
+{
+  "name": "valon-in-tech-tools",
+  "private": true,
+  "description": "Dev-only checks for the site in ../site. Not deployed.",
+  "type": "module",
+  "scripts": {
+    "check": "npm run check:html && npm run check:links",
+    "check:html": "html-validate --config .htmlvalidate.json ../site",
+    "check:links": "node check-links.mjs ../site"
+  },
+  "devDependencies": {
+    "html-validate": "11.29.0"
+  }
+}

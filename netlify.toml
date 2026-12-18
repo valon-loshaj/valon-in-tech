@@ -1,0 +1,6 @@
+# Only site/ is published. Docs, tooling and harness files stay out of the
+# public site. There is intentionally no build command: the site is static.
+# Publishing to production is gated manually in the Netlify UI (see
+# docs/decisions/0002-manual-publish-gate.md), not here.
+[build]
+  publish = "site"

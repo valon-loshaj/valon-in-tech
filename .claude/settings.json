@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm ci --ignore-scripts)",
+      "Bash(npm run check)",
+      "Bash(npm run check:html)",
+      "Bash(npm run check:links)"
+    ],
+    "ask": [
+      "Edit(**/netlify.toml)",
+      "Edit(**/.github/**)",
+      "Edit(**/.claude/settings.json)",
+      "Edit(**/tools/package.json)",
+      "Edit(**/tools/package-lock.json)",
+      "Edit(**/docs/spec/baseline.md)"
+    ],
+    "deny": [
+      "Bash(git push origin main)",
+      "Bash(git push origin main *)",
+      "Bash(git push origin HEAD:main)",
+      "Bash(git push origin HEAD:main *)",
+      "Bash(git push --force *)",
+      "Bash(git push -f *)",
+      "Bash(git push * --force)",
+      "Bash(git push * -f)"
+    ]
+  }
+}
