@@ -10,7 +10,7 @@
 
 | ID | Requirement | Notes |
 |---|---|---|
-| REQ-01 | The home page introduces Valon personally: tinkerer, critical thinker, technology-curious, reader, runner, software engineer by day, from Kosovo, living in the NYC tri-state area. It leads with personality, not a job title. | Headline still to be workshopped. Fixes B-14. |
+| REQ-01 | The home page opens with a personal, welcoming intro in Valon's own voice: what the site is, life and interests outside work, roots in Kosovo and the grit that came from them, and an invitation to think. There is no job-title tagline. | Copy in `copy/home.md`. Fixes B-14. |
 | REQ-02 | The site conveys independent, critical, human-centred thinking through its content and craft, without explicit slogans. | A tone guide for all copy. Reviewed by the owner on every content PR. |
 | REQ-03 | The About page tells Valon's story and covers the current role (software engineer at Salesforce). | Replaces the outdated consultancy copy. |
 | REQ-04 | The blog lives on `valonintech.dev`. Posts are readable here, and existing links to `blog.valonintech.dev` keep working through redirects. | Needs an ADR on how posts are authored and built. See open questions. |
@@ -33,6 +33,6 @@
 
 ## Open questions
 
-1. **Headline and intro copy (REQ-01).** Still being workshopped with the owner.
+1. **Intro copy (REQ-01).** The owner has written it. Light edits are pending approval.
 2. **Blog migration (REQ-04).** How many posts exist in `compiler-blog`, and in what format (MD or MDX)? Is anything there worth keeping as-is (URLs, comments, RSS)? Should new posts be written in Markdown in this repo?
 3. **Project list (REQ-05).** Which projects stay, and is the JS Craftsman's Workshop at `projects.valonintech.dev` still live?
