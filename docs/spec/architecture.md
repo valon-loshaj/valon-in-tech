@@ -47,7 +47,8 @@ tools/                # Eleventy config, package.json, checks
 | Projects | `/projects/` | `/pages/portfolio.html` |
 | Now | `/now/` | |
 | Blog index | `/blog/` | `/pages/blog.html` |
-| Blog post | `/blog/<slug>/` | `blog.valonintech.dev/posts/<slug>` and `blog.valonintech.dev/<slug>`, once the subdomain is aliased (step 6) |
+| Blog post | `/blog/<slug>/` | `blog.valonintech.dev/posts/<slug>` and `blog.valonintech.dev/<slug>`, once the subdomain is aliased (step 6). Any other old blog URL goes to `/blog/`. |
+| Not found | `/404.html` (Netlify serves it for any missing path) | |
 
 Redirects live in `netlify.toml`.
 
@@ -60,4 +61,4 @@ Each step is its own PR, previewed and published separately.
 3. ✅ **Blog.** Migrate the 9 listed posts and add the post list at `/blog/`. *(REQ-04)*
 4. ✅ **Design and accessibility.** A fresh visual design (workshopped with the owner first, see `design.md`), OS-aware theme, typography, accessibility fixes and image optimisation. *(NFR-02, 03, 04, B-07–B-11)*
 5. ✅ **Hardening.** Move the CSP and other security headers into `netlify.toml`, and add page metadata. *(NFR-07, B-02, B-10)*
-6. **After launch.** Retire the stand-alone blog and alias `blog.valonintech.dev` here for the redirects.
+6. **After launch.** Retire the stand-alone blog and alias `blog.valonintech.dev` here. The redirect rules are in `netlify.toml`; the owner moves the domain from the old Netlify site to this one, then shuts the old site down.
