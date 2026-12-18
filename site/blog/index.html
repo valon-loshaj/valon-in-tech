@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<script>
+		// Set the theme before first paint to avoid a flash of the wrong theme.
+		// Must stay above the CSP meta tag: a meta CSP only applies to what follows it.
+		(function() {
+			const theme = localStorage.getItem('theme') || 'light';
+			document.documentElement.setAttribute('data-theme', theme);
+		})();
+	</script>
+	<title>Blog · Valon Loshaj</title>
+	<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="/css/style.css">
+	<link rel="icon" href="/assets/vl-logo.png" type="image/x-icon">
+</head>
+
+<body>
+	<div id="menuButton">
+		<div></div>
+		<div></div>
+		<div></div>
+	</div>
+	<button type="button" id="themeToggle" aria-label="Toggle dark mode">
+		<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+			<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+		</svg>
+	</button>
+	<nav>
+		<ul class="menu-hidden" id="menu">
+			<li><a href="/">Home</a></li>
+			<li><a href="/now/">Now</a></li>
+			<li><a href="/blog/">Blog</a></li>
+			<li><a href="/projects/">Projects</a></li>
+		</ul>
+	</nav>
+	<section class="page">
+		<h1>Blog</h1>
+		<ul class="post-list">
+			<li>
+				<a href="/blog/clanchor-kickoff-post/">Your .claude config is drifting. And it is costing you more than you think.</a>
+				<time datetime="2026-04-14">April 14, 2026</time>
+				<p>How I built a package manager for Claude Code configuration</p>
+			</li>
+			<li>
+				<a href="/blog/ghost-in-a-loop/">Ghost in a Loop</a>
+				<time datetime="2026-01-14">January 14, 2026</time>
+				<p>What is Really Happening When LLMs Think</p>
+			</li>
+			<li>
+				<a href="/blog/english-programming-language/">English language as the next programming language?</a>
+				<time datetime="2025-06-06">June 6, 2025</time>
+				<p>Why natural language fails as code and what we need instead</p>
+			</li>
+			<li>
+				<a href="/blog/building-utter-sense-week-2/">Building utter-sense: The Pivot</a>
+				<time datetime="2024-02-07">February 7, 2024</time>
+				<p>Making a pivot to explore browser-based audio handling while maintaining the project&#39;s practical utility</p>
+			</li>
+			<li>
+				<a href="/blog/integer-to-roman/">Integer to Roman</a>
+				<time datetime="2024-02-01">February 1, 2024</time>
+			</li>
+			<li>
+				<a href="/blog/getting-unconfused-react-typescript/">Getting &#39;Unconfused&#39; on React with TypeScript</a>
+				<time datetime="2024-01-31">January 31, 2024</time>
+				<p>A practical guide to React and TypeScript integration</p>
+			</li>
+			<li>
+				<a href="/blog/the-llm-first-sldc-part-1/">The LLM First SDLC - Part 1: A New Approach to Problem Identification</a>
+				<time datetime="2024-01-17">January 17, 2024</time>
+				<p>Rethinking how we find, analyze and prioritize problems to solve.</p>
+			</li>
+			<li>
+				<a href="/blog/building-utter-sense-week-1/">Building utter-sense: A Week of RAG Pipeline Adventures in Salesforce</a>
+				<time datetime="2024-01-10">January 10, 2024</time>
+				<p>Exploring RAG pipelines &amp; Salesforce&#39;s AI Capabilities to Build a Smart Call Center Assistant</p>
+			</li>
+			<li>
+				<a href="/blog/the-art-of-shipping-things/">The Art of Shipping Software Projects</a>
+				<time datetime="2024-01-06">January 6, 2024</time>
+				<p>A guide to shipping software projects effectively</p>
+			</li>
+			<li>
+				<a href="/blog/react-redux-typescript/">React, Redux and TypeScript...how do they all come together?</a>
+				<time datetime="2024-01-06">January 6, 2024</time>
+				<p>Exploring the integration of React, Redux, and TypeScript</p>
+			</li>
+		</ul>
+
+	</section>
+
+	<footer>
+		<h3>Connect With Me</h3>
+		<div class="footer-links">
+			<a href="https://www.linkedin.com/in/valon-loshaj-5496861a7/" target="_blank">
+				<img src="/assets/LinkedIn_icon.svg" alt="LinkedIn Logo" class="small-logo-image">
+				LinkedIn
+			</a>
+			<a href="https://github.com/valon-loshaj" target="_blank">
+				<img src="/assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
+				GitHub
+			</a>
+		</div>
+	</footer>
+	<script src="/js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<script>
+		// Set the theme before first paint to avoid a flash of the wrong theme.
+		// Must stay above the CSP meta tag: a meta CSP only applies to what follows it.
+		(function() {
+			const theme = localStorage.getItem('theme') || 'light';
+			document.documentElement.setAttribute('data-theme', theme);
+		})();
+	</script>
+	<title>Building utter-sense: A Week of RAG Pipeline Adventures in Salesforce · Valon Loshaj</title>
+	<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="/css/style.css">
+	<link rel="icon" href="/assets/vl-logo.png" type="image/x-icon">
+</head>
+
+<body>
+	<div id="menuButton">
+		<div></div>
+		<div></div>
+		<div></div>
+	</div>
+	<button type="button" id="themeToggle" aria-label="Toggle dark mode">
+		<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+			<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+		</svg>
+	</button>
+	<nav>
+		<ul class="menu-hidden" id="menu">
+			<li><a href="/">Home</a></li>
+			<li><a href="/now/">Now</a></li>
+			<li><a href="/blog/">Blog</a></li>
+			<li><a href="/projects/">Projects</a></li>
+		</ul>
+	</nav>
+	<section class="page">
+		<article>
+			<header>
+				<h1>Building utter-sense: A Week of RAG Pipeline Adventures in Salesforce</h1>
+				<time datetime="2024-01-10">January 10, 2024</time>
+				<p class="subtitle">Exploring RAG pipelines &amp; Salesforce&#39;s AI Capabilities to Build a Smart Call Center Assistant</p>
+			</header>
+<p><strong>This week I worked on building a RAG (Retrieval Augmented Generation) pipeline</strong> that enhances call center operations. The system processes PDF-based knowledge articles to provide real-time response recommendations to agents during customer calls. By converting incoming audio to text transcripts, the system can automatically retrieve relevant information and generate suggested responses. While agents already have access to knowledge articles, this new application (which I'm calling &quot;utter-sense&quot;) proactively surfaces relevant content and recommended responses. Call center agents can use, ignore, or provide feedback on these suggestions, enabling continuous model improvement.</p>
+<p><strong>The utter-sense system architecture breaks down into three main components</strong> that work together to deliver real-time response recommendations to call center agents.</p>
+<p><strong>1. Data Pipeline:</strong> The foundation starts with our knowledge base - a collection of PDF files containing Q&amp;A content. These files go through a transformation process:</p>
+<ul>
+<li>First, they're ingested into Data Cloud as Unstructured Data Lake Objects (UDLOs)</li>
+<li>The UDLOs are then mapped to Unstructured Data Model Objects (UDMOs)</li>
+<li>A search index chunks these documents into semantically meaningful segments</li>
+<li>Finally, these chunks are converted into embeddings and stored in our vector database</li>
+</ul>
+<p><strong>2. Client Application:</strong> On the frontend, we're building a Lightning Web Component that integrates directly into the Salesforce interface. Here's what it does:</p>
+<ul>
+<li>Taps into the Service Cloud Voice Toolkit API to capture real-time call transcripts</li>
+<li>Processes these utterances to identify potential questions or topics</li>
+<li>Provides a clean interface for agents to view and interact with recommended responses</li>
+<li>Handles feedback collection to improve response quality over time</li>
+</ul>
+<p><strong>3. API Layer:</strong> The glue that holds it all together is a streamlined API layer that:</p>
+<ul>
+<li>Accepts incoming search queries based on processed utterances</li>
+<li>Performs vector similarity search against our knowledge base</li>
+<li>Uses a carefully crafted prompt template to generate contextual responses</li>
+<li>Returns formatted recommendations ready for agent consumption</li>
+</ul>
+<p>What makes this architecture particularly neat is how it leverages Salesforce's native capabilities while introducing modern RAG concepts. Instead of building separate services for vector search and response generation, we're keeping it simple with a single API endpoint that handles both operations. This approach should make maintenance and debugging a lot more straightforward.</p>
+<p>The beauty of this design is its simplicity - while there's a lot of complex processing happening under the hood, from the agent's perspective it's just a helpful assistant that surfaces relevant information exactly when they need it.</p>
+<p><strong>Getting the vector store up and running was quite the journey</strong>. Initially, I hit a wall with Salesforce's standard data ingestion - turns out they're pretty restrictive when it comes to handling unstructured data. My first instinct was to try converting PDFs to CSVs (classic developer move, right?), but that felt like forcing a square peg into a round hole.</p>
+<p>Then I discovered Einstein Data Libraries (EDL), which was a game-changer. Here's how the EDL pipeline works:</p>
+<ol>
+<li><strong>File Ingestion</strong>
+<ul>
+<li>EDL accepts PDF uploads directly</li>
+<li>Creates an &quot;AI Grounding File Ref&quot; data stream</li>
+<li>Automatically handles file metadata extraction (path, size, name)</li>
+</ul>
+</li>
+<li><strong>Data Model Creation</strong>
+<ul>
+<li>Generates a UDMO (Unstructured Data Model Object) called &quot;AI Grounding File Ref&quot;</li>
+<li>Auto-maps all fields from the data stream</li>
+<li>Handles the complex relationship between file metadata and content</li>
+</ul>
+</li>
+<li><strong>Search Index Configuration</strong>
+<ul>
+<li>Creates a &quot;File UDMO&quot; search index automatically</li>
+<li>Implements passage extraction for chunking</li>
+<li>Uses the Multilingual E5 Large Embedding Model</li>
+<li>Configures indexing fields based on content type</li>
+</ul>
+</li>
+</ol>
+<p><strong>The prompt engineering phase</strong> turned out to be surprisingly straightforward. Salesforce's Prompt Builder playground provided an intuitive environment for rapid iteration - a welcome relief after the complexity of setting up the vector store. The workflow felt natural: write, test, refine, repeat.</p>
+<p>The system handles all the heavy lifting - at runtime, it executes the vector search, retrieves relevant chunks, and seamlessly injects them into the prompt template. This approach not only simplified the code but also made it easier to maintain and iterate on the prompt structure as requirements evolved.</p>
+<p>The real magic happened when integrating the vector search results. Instead of complex data pipelines, Salesforce simplified it down to what essentially feels like template merge fields.</p>
+<p>While the implementation is working, there are some important questions that I feel are still left unanswered based on what's available through Data Cloud currently:</p>
+<ol>
+<li><strong>Data Ingestion Scalability</strong>
+<ul>
+<li>How do we handle continuous updates to knowledge articles?</li>
+<li>What's the best way to manage document versions?</li>
+</ul>
+</li>
+<li><strong>Performance Optimization</strong>
+<ul>
+<li>Current average response time: ~3000ms which isn't horrible, but may feel slow in the real world when call center agents are actually interacting with this agent</li>
+<li>Chunking strategy optimization needed for better retrieval: Is passage based chunking the best approach? I couldn't find a way to modify this chunking strategy within Data Cloud</li>
+<li>Potential for response caching</li>
+</ul>
+</li>
+<li><strong>Enterprise Integration Challenges</strong>
+<ul>
+<li>Need a strategy for handling distributed knowledge bases</li>
+<li>Question of how to handle cross-org data sharing</li>
+</ul>
+</li>
+</ol>
+<p>One of the most interesting challenges I'm still working through is the question of centralized knowledge management. Most enterprises have their documentation scattered across SharePoint, Confluence, internal wikis, and various other systems. Creating a unified ingestion pipeline that can handle this diversity while maintaining consistent vector representations is going to be crucial for broader adoption.</p>
+<p><strong>While finalizing the client implementation</strong> for the MVP, I opted for a streamlined approach to the client-side implementation. Rather than creating separate endpoints for search and response generation, I consolidated everything into a single Salesforce API. This API handles both the knowledge article search and LLM response generation, simplifying the architecture significantly. The integration was made even smoother thanks to Salesforce's Models API, which can be accessed directly through Apex. This approach not only reduces complexity but also makes the system more maintainable and easier to debug.</p>
+<p><strong>Reflecting back on the journey</strong> of this week's progress, I'm genuinely impressed by how Salesforce has democratized RAG implementation. What would have been a complex, multi-month project just a year or two ago can now be accomplished through a series of configurable steps. The platform has abstracted away much of the complexity, making advanced AI capabilities accessible to developers who might not have deep machine learning expertise. It's remarkable to think that developers can now take a PDF document, and through the combination of Einstein Data Libraries, prompt templates, and AgentForce, create an interactive AI system that can intelligently discuss its contents.</p>
+<p><strong>Looking at the bigger picture,</strong> while Salesforce has made significant strides in rolling out their Generative AI services, their position in the broader AI landscape raises interesting questions. On one hand, they've successfully integrated AI capabilities that are now considered table stakes, putting them in the conversation with tech giants like Google, Microsoft, Amazon, Meta, and Netflix. On the other hand, many of these capabilities have been available from other providers for some time now, which suggests Salesforce might be playing catch-up rather than leading the innovation charge.</p>
+<p>However, what Salesforce might lack in being first-to-market, they make up for in enterprise integration and ease of use. Their approach of making complex AI implementations accessible through their familiar platform could prove to be a winning strategy, especially for organizations already invested in their ecosystem.</p>
+<p><strong>Looking ahead to 2025</strong>, I'm excited about the potential for generative AI to break through in non-tech sectors. As these tools become more integrated into enterprise platforms like Salesforce, we're likely to see innovative applications that deliver tangible ROI across industries. The real breakthrough won't just be in the technology itself, but in how it's applied to solve real-world business problems in practical, measurable ways.</p>
+
+		</article>
+
+	</section>
+
+	<footer>
+		<h3>Connect With Me</h3>
+		<div class="footer-links">
+			<a href="https://www.linkedin.com/in/valon-loshaj-5496861a7/" target="_blank">
+				<img src="/assets/LinkedIn_icon.svg" alt="LinkedIn Logo" class="small-logo-image">
+				LinkedIn
+			</a>
+			<a href="https://github.com/valon-loshaj" target="_blank">
+				<img src="/assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
+				GitHub
+			</a>
+		</div>
+	</footer>
+	<script src="/js/script.js"></script>
+</body>
+
+</html>

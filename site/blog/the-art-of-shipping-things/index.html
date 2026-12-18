@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<script>
+		// Set the theme before first paint to avoid a flash of the wrong theme.
+		// Must stay above the CSP meta tag: a meta CSP only applies to what follows it.
+		(function() {
+			const theme = localStorage.getItem('theme') || 'light';
+			document.documentElement.setAttribute('data-theme', theme);
+		})();
+	</script>
+	<title>The Art of Shipping Software Projects · Valon Loshaj</title>
+	<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="/css/style.css">
+	<link rel="icon" href="/assets/vl-logo.png" type="image/x-icon">
+</head>
+
+<body>
+	<div id="menuButton">
+		<div></div>
+		<div></div>
+		<div></div>
+	</div>
+	<button type="button" id="themeToggle" aria-label="Toggle dark mode">
+		<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+			<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+		</svg>
+	</button>
+	<nav>
+		<ul class="menu-hidden" id="menu">
+			<li><a href="/">Home</a></li>
+			<li><a href="/now/">Now</a></li>
+			<li><a href="/blog/">Blog</a></li>
+			<li><a href="/projects/">Projects</a></li>
+		</ul>
+	</nav>
+	<section class="page">
+		<article>
+			<header>
+				<h1>The Art of Shipping Software Projects</h1>
+				<time datetime="2024-01-06">January 6, 2024</time>
+				<p class="subtitle">A guide to shipping software projects effectively</p>
+			</header>
+<h2>Introduction</h2>
+<p>One of the most important indicators of success in software development is whether the built solution operates stably in production. Therefore, successfully 'shipping' a project is crucial to achieving success. However, the natural tendency for software projects is to resist shipping - it's more common for projects to be shipped to production kicking and screaming than to be shipped smoothly.</p>
+<p>Why is this, and what aspects of software development make this so? This, and much more was discussed on an episode of the Pragmatic Engineer podcast which I listened to recently. As I was listening to the interview between Gergely Orosz and Sean Goedecke, I found myself nodding along in agreement with much of what was being discussed. This brought to the forefront of my mind so many experiences that I wanted to put on paper, which is how this blog post came to be.</p>
+<p>I highly recommend Sean's blog post &quot;How I Ship Projects at Big Tech Companies&quot;. Additionally, Gergely's newsletter and podcast, &quot;The Pragmatic Engineer&quot;, has become the tech content I most look forward to reading during the week. Now, let's dive into shipping this blog post.</p>
+<h2>The Critical Role of the Tech Lead</h2>
+<p>The biggest point that resonated with me from Sean's blog post was regarding the tech lead or directly responsible individual (DRI) role, specifically the criticality of this individual on a project. While a project's success isn't solely due to this individual's efforts, it's very likely the project wouldn't ship without them.</p>
+<p>Who is this individual? They're someone who has both breadth and depth of knowledge on the project. They understand how all the inner workings of the project function together to create the overall solution. On many projects I've worked on, this individual has been me. I can't say I consciously strive for this role, but I consider myself hyper-curious, always wanting to know how things work. Even on projects where I'm not formally the tech lead or DRI, I somehow find myself playing that role. On every project in my career, I've ended up being &quot;the project encyclopedia,&quot; knowing everything about the technical functionality. I find myself being the individual that &quot;gets the project over the finish line.&quot; The one thing I enjoy almost as much as building software is seeing it deployed into the wild and having users interact with it.</p>
+<h2>What is Shipping?</h2>
+<p>It's important to define what qualifies as shipping software. In my view, shipping software involves taking a solution from ideation through design, development, testing, release, and maintenance. When that solution is functioning in production as expected and, most importantly, is stable, it's shipped.</p>
+<p>However, Sean brings up a crucial point: something is not shipped unless the leadership team wanting that solution in production considers it shipped. I'll refer to these individuals as stakeholders in this blog post - they could be anyone from the business, a staff-level engineer, a CTO, and beyond. Unless that person or group acknowledges the solution as shipped, it's not shipped. This is a critical distinction because whatever checklist you've created to establish something as shipped becomes irrelevant if the key stakeholders don't acknowledge it as such.</p>
+<p>Looking back on numerous releases throughout my career, I always appreciated the positive reinforcement from leadership after a project goes live, or the words of gratitude from my manager after a big project crosses the finish line. But I never viewed that as the definitive measure of whether a project was live. After hearing Sean's perspective, I have a whole new outlook on those experiences.</p>
+<h2>Building and Maintaining Trust</h2>
+<p>Working with stakeholders is crucial to any project's success. Understanding their goals and maintaining consistent communication is critical throughout the software development lifecycle. While establishing a good working relationship with stakeholders is important, earning their trust is paramount.</p>
+<p>Reflecting on previous projects, most stakeholders had limited technical knowledge but clear visions of what they wanted built and their goals. They relied heavily on me as their guide through the technical complexities. Their confidence mirrored my own: if I showed concern, they worried; if I expressed confidence about delivery timelines, they felt assured; when they raised potential edge cases and I demonstrated I'd already planned for them, their trust grew.</p>
+<p>Sean highlights several effective ways to maintain leadership trust:</p>
+<ul>
+<li>Build a track record of successful shipping</li>
+<li>Project confidence (your worry becomes their worry)</li>
+<li>Demonstrate competence (aim for a NASA mission control vibe)</li>
+<li>Communicate professionally and proactively through regular updates</li>
+</ul>
+<h2>Ship Early, Often, and Confidently</h2>
+<p>The frequency of shipping to production directly correlates with stakeholder confidence. Early feature sharing with stakeholders is equally crucial - waiting until a feature is complete before showing it is risky. More often than not, stakeholders' mental image differs from the engineering team's understanding.</p>
+<p>In my projects, I prefer showing features to stakeholders even with some edge cases uncovered and UI/UX elements unpolished. This approach provides invaluable feedback and allows for quick course correction if needed. Moreover, it helps stakeholders familiarize themselves with the solution well before UAT testing.</p>
+<p>Transparency builds trust. Even if stakeholders don't understand technical details like caching issues causing slower load times, showing them the application in action - slow loading due to the missing cache and all - demonstrates tangible progress. Avoiding any appearance of hiding information is crucial to maintaining trust.</p>
+<p>Regular production deployments are vital. Consider this scenario: you're leading a project where stakeholders haven't deployed to production in over 12 months. Their deployment process knowledge has faded, and their confidence is practically non-existent. It's like basketball - if you haven't played in years, your skills deteriorate. But with regular practice, you regain competence. Shipping to production is similar - it's a muscle that needs regular exercise.</p>
+<p>I once worked on a project with only two releases in the previous year. One release went so poorly that a stakeholder suggested never touching that build again and starting fresh for new requirements. After six months of my involvement, we achieved bi-weekly releases. We started small with monthly deployments, familiarizing stakeholders with processes and procedures. After seeing several successful bugfix deployments, their anxiety noticeably decreased. By the end of my tenure, they were considering weekly and ad-hoc releases - a testament to the power of trust and confidence.</p>
+<h2>Conclusion</h2>
+<p>Sean captures it perfectly: &quot;The default state of a project is to <em>not ship</em>: to be delayed indefinitely, cancelled, or to go out half-baked and burst into flames.&quot; My key takeaways from Sean's insights and my own experiences are that while shipping software will always be challenging, having a tech lead with comprehensive project knowledge provides a solid foundation for success. Combined with strong stakeholder trust, this foundation enables teams to successfully ship projects to production and into users' hands.</p>
+
+		</article>
+
+	</section>
+
+	<footer>
+		<h3>Connect With Me</h3>
+		<div class="footer-links">
+			<a href="https://www.linkedin.com/in/valon-loshaj-5496861a7/" target="_blank">
+				<img src="/assets/LinkedIn_icon.svg" alt="LinkedIn Logo" class="small-logo-image">
+				LinkedIn
+			</a>
+			<a href="https://github.com/valon-loshaj" target="_blank">
+				<img src="/assets/github-logo.svg.png" alt="GitHub Logo" class="small-logo-image">
+				GitHub
+			</a>
+		</div>
+	</footer>
+	<script src="/js/script.js"></script>
+</body>
+
+</html>
