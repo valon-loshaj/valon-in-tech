@@ -22,8 +22,10 @@ My gear is pretty minimal. I primarily work off of a 15-inch MacBook, docked in 
 
 ## Terminal
 
-- TODO
+I use [Ghostty](https://ghostty.org/) with [Dracula](https://draculatheme.com/) themed colors.
 
 ## Notebooks and pens
 
-- TODO
+I like graph paper with faded grid lines, usually small pocket-sized notebooks from [Field Notes](https://fieldnotesbrand.com/). I have one bigger notebook that is always in my backpack for when I'm doing more diagramming and design work.
+
+For pens, I use the uni-ball Jetstream micro.
