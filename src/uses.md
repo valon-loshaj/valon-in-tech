@@ -7,7 +7,7 @@ permalink: /uses/
 ---
 # Uses
 
-The gear, terminal setup, notebooks and pens I use.
+These are the gear, terminal setup, notebooks and pens I use.
 
 ## Gear
 
