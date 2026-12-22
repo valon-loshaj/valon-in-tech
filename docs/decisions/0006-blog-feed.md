@@ -1,6 +1,6 @@
-# 0006. Generate the blog feed from our own template
+# 0006. Generate the blog feed with the Eleventy RSS plugin
 
-- **Status:** proposed
+- **Status:** accepted
 - **Date:** 2026-12-22
 - **Relates to:** REQ-09, NFR-04, NFR-05
 
@@ -18,10 +18,11 @@ RSS 2.0 and Atom are both read by every mainstream feed reader. Atom is the more
 
 ## Decision
 
-Proposed: option 1. The template is small enough to own, and full posts are kinder to the people who chose to follow along.
+Option 3, chosen by the owner. It's maintained by the Eleventy project and handles relative links and images if posts ever use them. It's pinned to an exact version like the other tools, and only runs at build time, so nothing from it ships to visitors.
 
 ## Consequences
 
 - The feed lives at `/feed.xml`. Every page's `<head>` points to it so readers can discover it, and `/blog/` has a visible link.
 - A new post appears in the feed with no extra step (NFR-05).
-- If a post ever uses a relative link or image, the feed needs to make it absolute. That would be the time to revisit option 3.
+- One more dev dependency (`@11ty/eleventy-plugin-rss`, plus one small package it needs) to keep updated.
+- Each post's HTML is committed a second time, inside the feed, so PR diffs for posts get longer.

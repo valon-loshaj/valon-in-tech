@@ -8,3 +8,4 @@ eleventyExcludeFromCollections: ["posts"]
 			<h1>Blog</h1>
 			{%- set posts = collections.posts | reverse %}
 			{% include "post-list.njk" %}
+			<p><a href="/feed.xml">rss feed</a></p>
