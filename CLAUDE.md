@@ -38,7 +38,7 @@ Valon's personal site at `valonintech.dev`. It is a static site: Eleventy render
 
 ## Common changes
 
-- **New blog post:** add `src/blog/<slug>.md` with `title`, `date` (`YYYY-MM-DD`) and an optional `subtitle` in its front matter. It appears on `/blog/` and on the home page's latest writing list.
+- **New blog post:** add `src/blog/<slug>.md` with `title`, `date` (`YYYY-MM-DD`) and an optional `subtitle` in its front matter. It appears on `/blog/`, in the feed, and on the home page's latest writing list.
 - **Now page:** edit `src/now.md` and update its *Last updated* line.
 - **Finished a book:** move its section from `src/now.md` to `src/reading.md` (newest first), with the heading one level up (`##`).
 - **Uses page:** edit `src/uses.md`.
