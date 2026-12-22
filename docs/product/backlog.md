@@ -6,7 +6,16 @@ Keep this file short and current: remove items when their PR merges, and don't r
 
 ## Next
 
+In priority order. An item without a REQ or NFR gets one in `requirements.md` when it's picked up.
+
 - **Refresh the Projects page** (REQ-05). The owner will supply the projects. Side Quest is the only one listed today. Still to confirm: the *(proposed)* write-up format in REQ-05 (why it was built, and what was learned).
+- **RSS or Atom feed** for the blog, so readers can follow along without any tracking.
+- **`sitemap.xml` and `robots.txt`**, so search engines can find every page.
+- **Text highlight colour**: a yellow highlighter in light mode and terminal green in dark, following `docs/spec/design.md`.
+- **Lighthouse check** (NFR-02, NFR-04): a one-time audit of speed and accessibility, fixing what it finds.
+- **Colophon page**: how the site is built and why, including a short history. The ADRs hold most of the material.
+- **Reading list page**: a home for books once they leave the Now page.
+- **`/uses` page**: gear, terminal setup, notebooks and pens. The owner supplies the list.
 
 ## Owner to do (outside the repo)
 
@@ -14,8 +23,6 @@ Keep this file short and current: remove items when their PR merges, and don't r
 
 ## Ideas (not decided)
 
-- An RSS or Atom feed for the blog.
-- `sitemap.xml` and `robots.txt`.
 - Share the gamified 10K training app on the Now page or as a project, once the owner is ready (mentioned in `src/now.md`).
 
 ## Known quirks
