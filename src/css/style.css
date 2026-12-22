@@ -212,6 +212,11 @@ footer.site a {
 	color: var(--muted);
 }
 
+/* The site's own pages aren't "elsewhere": the first one starts a group on the right. */
+footer.site a[href^="https:"] + a[href^="/"] {
+	margin-left: auto;
+}
+
 /* ---- Text ---- */
 
 p,

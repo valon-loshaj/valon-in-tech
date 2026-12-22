@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<script src="/js/theme-init.js"></script>
+	<title>Colophon · Valon Loshaj</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="How this site is built, why it&#39;s built that way, and how it got here.">
+	<link rel="canonical" href="https://valonintech.dev/colophon/">
+	<meta property="og:site_name" content="Valon Loshaj">
+	<meta property="og:title" content="Colophon">
+	<meta property="og:description" content="How this site is built, why it&#39;s built that way, and how it got here.">
+	<meta property="og:url" content="https://valonintech.dev/colophon/">
+	<meta property="og:type" content="website">
+	<meta property="og:image" content="https://valonintech.dev/assets/social-card.jpg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="$ whoami: Valon Loshaj, on graph paper">
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="alternate" type="application/atom+xml" title="Valon Loshaj" href="/feed.xml">
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="icon" href="/assets/favicon.png" type="image/png">
+	<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head>
+
+<body>
+	<a class="skip" href="#main">Skip to content</a>
+	<div class="page">
+		<header class="site">
+			<a class="brand" href="/"><span aria-hidden="true">~/</span>valon</a>
+			<nav aria-label="Main">
+				<a href="/now/">now</a>
+				<a href="/blog/">blog</a>
+				<a href="/projects/">projects</a>
+			</nav>
+			<button type="button" id="themeToggle" aria-pressed="false">dark</button>
+		</header>
+		<main id="main">
+			<p class="prompt"><span>$</span> cat ~/colophon.md</p>
+<h1>Colophon</h1>
+<p>How this site is built, why it's built that way, and how it got here.</p>
+<h2>The look</h2>
+<p>I love a good notebook and pen, and I love my terminal, so the site is a bit of both. I made light mode represent warm cream graph paper, with faded blue lines and ink-blue links. I made dark mode represent a graphite terminal, with green accents.</p>
+<p>I made all of the text monospace, using whichever font your system already has. I also matched the line spacing to the graph paper, so the words sit on the grid like they would in a real notebook.</p>
+<h2>The build</h2>
+<ul>
+<li>I write the posts and pages in Markdown and a few templates.</li>
+<li><a href="https://www.11ty.dev/">Eleventy</a> turns them into plain HTML before anything is deployed.</li>
+<li>I commit the generated HTML to the repo next to its source, and an automated check fails if the two don't match.</li>
+<li><a href="https://www.netlify.com/">Netlify</a> serves those files as they are. It doesn't build anything.</li>
+</ul>
+<p>There's no framework running in your browser. The only JavaScript is for switching between light and dark.</p>
+<h2>The why</h2>
+<p>I want this site to be simple and stable. It's a small personal site, so it should be easy to maintain, and I keep my experiments elsewhere.</p>
+<p>I don't use any third-party scripts, fonts, analytics or trackers, and the site tells your browser to block anything that doesn't come from here. If you use the theme toggle, your choice is saved in your own browser and that's it.</p>
+<p>I also publish every change by hand. Merging a change doesn't put it live, so I look at a preview first and then publish it myself. Committing the generated HTML helps here too, because I can review exactly what will go out.</p>
+<h2>A short history</h2>
+<ul>
+<li>In <strong>December 2023</strong> I built the first version with hand-written HTML, CSS and JavaScript. I started on Heroku and then moved to Netlify.</li>
+<li>In <strong>January 2025</strong> I made a round of updates and fixes. The blog was its own Next.js site back then, on a separate subdomain.</li>
+<li>In <strong>December 2026</strong> I did the redesign you're looking at. I made most of the changes with Claude, starting from written requirements and a record of each decision. I moved the blog in here too, and old links to it still work.</li>
+</ul>
+<h2>The source</h2>
+<p>It's all <a href="https://github.com/valon-loshaj/valon-in-tech">on GitHub</a>, including the <a href="https://github.com/valon-loshaj/valon-in-tech/tree/main/docs/decisions">decision records</a> with the options I didn't pick.</p>
+
+
+		</main>
+		<footer class="site">
+			<span aria-hidden="true"># elsewhere</span>
+			<a href="https://www.linkedin.com/in/valon-loshaj-5496861a7/">linkedin</a>
+			<a href="https://github.com/valon-loshaj">github</a>
+			<a href="/colophon/">colophon</a>
+		</footer>
+	</div>
+	<script src="/js/script.js"></script>
+</body>
+
+</html>
