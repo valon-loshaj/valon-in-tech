@@ -36,3 +36,5 @@ My fun read, and an obsessive one. After finishing the latest season of the show
 ### The Essays of Warren Buffett
 
 I just cracked the cover on this one. I've always admired Buffett, and Charlie Munger, as practical, pragmatic and grounded minds, and I've followed a lot of their principles. Warren sadly passed away this year, and I'm looking forward to spending time with his older writing. Like Petzold, he had a gift for explaining complex topics in plain terms, and he was a phenomenal teacher of finance and of good life lessons in general.
+
+Finished books move to the [reading list](/reading/).

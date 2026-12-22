@@ -18,6 +18,8 @@
 | REQ-06 | A Now page covers what Valon is currently learning, reading and training for, with a "last updated" date. | Copy lives in `src/now.md`. Update the date with each change. |
 | REQ-07 | A recruiter can reach LinkedIn (role and experience) in one click from every page. This is secondary in the layout. | Footer link |
 | REQ-08 | Visitors contact Valon through LinkedIn or GitHub. There is no form or public email. | |
+| REQ-12 | A reading list page keeps the books Valon has finished, once they leave the Now page, so they aren't lost when Now changes. | Copy lives in `src/reading.md`. Linked from the Now page's Reading section. |
+| REQ-13 | A uses page lists Valon's gear, terminal setup, notebooks and pens. | Owner-supplied list in `src/uses.md`. Linked from the footer. |
 
 ## Quality
 

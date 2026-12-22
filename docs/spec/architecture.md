@@ -15,6 +15,8 @@ src/                  # source of truth (not deployed)
   _includes/          # layouts and partials (head, nav, footer)
   index.njk           # home (owner-written intro)
   now.md
+  reading.md          # finished books
+  uses.md             # gear, terminal, notebooks and pens
   projects.njk
   blog/
     index.njk         # post list, generated from posts
@@ -46,6 +48,8 @@ tools/                # Eleventy config, package.json, checks
 | Home | `/` | `/pages/about-me.html` (the About page is retired, REQ-03) |
 | Projects | `/projects/` | `/pages/portfolio.html` |
 | Now | `/now/` | |
+| Reading list | `/reading/` | |
+| Uses | `/uses/` | |
 | Blog index | `/blog/` | `/pages/blog.html` |
 | Blog post | `/blog/<slug>/` | `blog.valonintech.dev/posts/<slug>` and `blog.valonintech.dev/<slug>`, once the subdomain is aliased (step 6). Any other old blog URL goes to `/blog/`. |
 | Not found | `/404.html` (Netlify serves it for any missing path) | |
