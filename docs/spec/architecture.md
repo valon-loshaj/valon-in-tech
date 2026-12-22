@@ -30,7 +30,7 @@ tools/                # Eleventy config, package.json, checks
 - `cd tools && npm run build` renders `../src` into `../site`. It's run locally (or by Claude) before committing.
 - `npm run check` validates the HTML and checks the links in `site/`.
 - CI runs the build and fails if `site/` differs from the committed copy, so the reviewed HTML is always the HTML that goes live. CI then runs the checks.
-- Eleventy is a dev-time dependency only. Nothing from `node_modules` ships to visitors.
+- Eleventy and its RSS plugin are dev-time dependencies only. Nothing from `node_modules` ships to visitors.
 
 ## Pages and posts
 
@@ -51,6 +51,13 @@ tools/                # Eleventy config, package.json, checks
 | Not found | `/404.html` (Netlify serves it for any missing path) | |
 
 Redirects live in `netlify.toml`.
+
+## Feed, sitemap and robots.txt
+
+- `/feed.xml` is an Atom feed with every post in full, newest first (REQ-09, ADR 0006). The RSS plugin generates it, configured in `tools/eleventy.config.mjs`, with the title and description from `site.json`. Every page's `<head>` links to it for discovery, and `/blog/` links to it below the post list.
+
+- `src/sitemap.njk` renders `/sitemap.xml` from every page in Eleventy's collections (URLs ending in `/`), so new pages and posts are included automatically (NFR-08). A page that shouldn't be listed (the 404) sets `eleventyExcludeFromCollections: true`.
+- `src/robots.njk` renders `/robots.txt`. It allows every crawler and points to the sitemap.
 
 ## Delivery plan
 
