@@ -20,6 +20,7 @@
 | REQ-08 | Visitors contact Valon through LinkedIn or GitHub. There is no form or public email. | |
 | REQ-09 | Readers can follow the blog in a feed reader, without tracking or an account. | ADR 0006 |
 | REQ-10 | Text a visitor selects is highlighted in the site's own style: a yellow highlighter on paper, terminal green in the dark. | Details in `docs/spec/design.md`. |
+| REQ-11 | A curious visitor can find out how the site is built, why it's built that way, and a short history of it. | Colophon page, linked from the footer. Copy lives in `src/colophon.md`. The facts come from the ADRs and specs, so update it when one of them changes what it says. |
 | REQ-12 | A reading list page keeps the books Valon has finished, once they leave the Now page, so they aren't lost when Now changes. | Copy lives in `src/reading.md`. Linked from the Now page's Reading section. |
 | REQ-13 | A uses page lists Valon's gear, terminal setup, notebooks and pens. | Owner-supplied list in `src/uses.md`. Linked from the footer. |
 

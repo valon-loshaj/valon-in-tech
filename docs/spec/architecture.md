@@ -17,6 +17,7 @@ src/                  # source of truth (not deployed)
   now.md
   reading.md          # finished books
   uses.md             # gear, terminal, notebooks and pens
+  colophon.md
   projects.njk
   blog/
     index.njk         # post list, generated from posts
@@ -50,6 +51,7 @@ tools/                # Eleventy config, package.json, checks
 | Now | `/now/` | |
 | Reading list | `/reading/` | |
 | Uses | `/uses/` | |
+| Colophon | `/colophon/` | |
 | Blog index | `/blog/` | `/pages/blog.html` |
 | Blog post | `/blog/<slug>/` | `blog.valonintech.dev/posts/<slug>` and `blog.valonintech.dev/<slug>`, once the subdomain is aliased (step 6). Any other old blog URL goes to `/blog/`. |
 | Not found | `/404.html` (Netlify serves it for any missing path) | |

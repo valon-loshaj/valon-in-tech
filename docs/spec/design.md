@@ -33,7 +33,8 @@ The grid, margin line and tape are decorative and stay faint, so they never comp
 
 ## Layout and behaviour
 
-- **Nav:** always visible, with no hamburger menu. It holds `now`, `blog` and `projects`, and the current page is marked with `>` and `aria-current`. Secondary pages stay out of it so it fits on a phone: the reading list is linked from the Now page, and uses from the footer. Below 30rem the header becomes two rows: brand and theme toggle, then the nav.
+- **Nav:** always visible, with no hamburger menu. It holds `now`, `blog` and `projects`, and the current page is marked with `>` and `aria-current`. Secondary pages stay out of it so it fits on a phone: they're linked from the footer, except the reading list, which is linked from the Now page. Below 30rem the header becomes two rows: brand and theme toggle, then the nav.
+- **Footer:** LinkedIn and GitHub under `# elsewhere`, with links to the site's own extra pages (`uses` and `colophon`) set apart on the right. Below 30rem `# elsewhere` gets its own row, so the links stay together.
 - **Home:** the photo and name, then the intro, then `## latest writing` with the three newest posts, then a link to `/blog/`.
 - **Post lists:** a date column and title on wide screens. On narrow screens the date sits above the title.
 - **Theme:** follows the OS by default. The toggle saves an explicit choice to `localStorage`. A tiny script loaded first in `<head>` (`/js/theme-init.js`) sets the theme before first paint (NFR-03). Without JavaScript, CSS falls back to the OS preference.
