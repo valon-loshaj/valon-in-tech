@@ -3,8 +3,9 @@ layout: page.njk
 title: Blog
 description: Notes and essays on software engineering, AI and technology.
 prompt: ls -t ~/blog
-eleventyExcludeFromCollections: true
+eleventyExcludeFromCollections: ["posts"]
 ---
 			<h1>Blog</h1>
 			{%- set posts = collections.posts | reverse %}
 			{% include "post-list.njk" %}
+			<p><a href="/feed.xml">rss feed</a></p>
