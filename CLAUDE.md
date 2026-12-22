@@ -8,7 +8,7 @@ Valon's personal site at `valonintech.dev`. It is a static site: Eleventy render
 |---|---|---|
 | `src/` | **Source** for the site: templates (`_includes/`), pages, CSS, JS, images. Edit here. | No |
 | `site/` | **Generated** web root, built from `src/`. Never edit it by hand. | **Yes** (only this) |
-| `docs/product/` | **Why**: vision, audience, requirements | No |
+| `docs/product/` | **Why**: vision, audience, requirements, backlog | No |
 | `docs/spec/` | **What/how**: technical specs. `baseline.md` is a frozen as-is snapshot. | No |
 | `docs/decisions/` | ADRs, one per real choice. Copy `0000-template.md`. | No |
 | `tools/` | Dev-only build (Eleventy) and checks (HTML validation, link check) | No |
@@ -36,7 +36,15 @@ Valon's personal site at `valonintech.dev`. It is a static site: Eleventy render
 - Anything in `src/` that ends up in `site/` is public. Keep notes, drafts and tooling out of `src/`.
 - Keep it simple. This is a small personal site, so prefer the smallest change that meets the requirement.
 
+## Common changes
+
+- **New blog post:** add `src/blog/<slug>.md` with `title`, `date` (`YYYY-MM-DD`) and an optional `subtitle` in its front matter. It appears on `/blog/` and on the home page's latest writing list.
+- **Now page:** edit `src/now.md` and update its *Last updated* line.
+- **Projects:** edit `src/projects.njk`.
+- **Site-wide title, URL or description:** `src/_data/site.json`.
+
 ## Current state
 
 - The redesign is complete (all six steps in `docs/spec/architecture.md`). `docs/spec/design.md` describes the visual design, so follow it for any UI change. Baseline issues are tracked as `B-xx` in `docs/spec/baseline.md`; reference any that are still open in PRs and ADRs.
+- What's next lives in `docs/product/backlog.md`. Start there when there's no specific request.
 - `docs/product/vision.md` is accepted. `docs/product/requirements.md` (REQ-xx and NFR-xx) is in draft, and its open questions are the owner's to answer. Don't assume answers to them.
