@@ -18,6 +18,7 @@
 | REQ-06 | A Now page covers what Valon is currently learning, reading and training for, with a "last updated" date. | Copy lives in `src/now.md`. Update the date with each change. |
 | REQ-07 | A recruiter can reach LinkedIn (role and experience) in one click from every page. This is secondary in the layout. | Footer link |
 | REQ-08 | Visitors contact Valon through LinkedIn or GitHub. There is no form or public email. | |
+| REQ-11 | A curious visitor can find out how the site is built, why it's built that way, and a short history of it. | Colophon page, linked from the footer. Copy lives in `src/colophon.md`. The facts come from the ADRs and specs, so update it when one of them changes what it says. |
 
 ## Quality
 

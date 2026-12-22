@@ -13,7 +13,6 @@ In priority order. An item without a REQ or NFR gets one in `requirements.md` wh
 - **`sitemap.xml` and `robots.txt`**, so search engines can find every page.
 - **Text highlight colour**: a yellow highlighter in light mode and terminal green in dark, following `docs/spec/design.md`.
 - **Lighthouse check** (NFR-02, NFR-04): a one-time audit of speed and accessibility, fixing what it finds.
-- **Colophon page**: how the site is built and why, including a short history. The ADRs hold most of the material.
 - **Reading list page**: a home for books once they leave the Now page.
 - **`/uses` page**: gear, terminal setup, notebooks and pens. The owner supplies the list.
 
