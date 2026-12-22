@@ -9,6 +9,7 @@ The site is an **engineer's notebook** opened on a **terminal**. Valon loves a g
 - **Light mode is paper.** Warm cream (not white), faded blue graph-paper lines, a faint red margin line on wide screens, ink-blue links, and a yellow highlighter stroke on hover.
 - **Dark mode is a terminal.** Graphite (not black), a faint green grid, phosphor-green accents, and a selection-style block on link hover.
 - **Terminal details everywhere.** The home link is `~/valon`. Each page title has a shell prompt above it (`$ whoami`, `$ cat ~/now.md`, `$ ls -t ~/blog`). Headings start with `##`. Dates are ISO (`2026-04-14`). The theme toggle reads `[ ] dark` / `[x] dark`. Code blocks look like a terminal window in both themes.
+- **Selected text (REQ-10)** uses the same colours as link hover: yellow highlighter on paper, a green block in the terminal. Code blocks select in green in both themes, because they're always a terminal.
 - **Notebook details.** The home photo is a print taped onto the page. Body text sits on the graph grid: line height and vertical spacing are multiples of the grid size (`--grid`, 28px).
 
 ## Type
@@ -25,6 +26,8 @@ All tokens are CSS custom properties at the top of `style.css`, one set per them
 | Body text on background | 13.5:1 | 12.5:1 |
 | Muted text (dates, subtitles) | 5.9:1 | 6.6:1 |
 | Accent (links, prompts) | 7.7:1 | 9.8:1 |
+| Selected text | 11.7:1 | 9.8:1 |
+| Selected code | 8.7:1 | 10.6:1 |
 
 The grid, margin line and tape are decorative and stay faint, so they never compete with text.
 
@@ -41,6 +44,7 @@ The grid, margin line and tape are decorative and stay faint, so they never comp
 - Focus rings are visible (`:focus-visible`, in the accent colour).
 - The theme toggle is a real `<button>` with `aria-pressed`.
 - The blinking cursor is decorative (`aria-hidden`) and stops under `prefers-reduced-motion`.
+- Headings don't skip levels: sections in a post start at `##`.
 - Decorative prefixes like `##` and `>` come from CSS, so screen readers don't read them out. The `~/` in the brand is `aria-hidden`.
 
 ## Images (NFR-04)

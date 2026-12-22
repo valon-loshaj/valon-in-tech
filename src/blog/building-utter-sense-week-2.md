@@ -4,19 +4,19 @@ date: "2025-02-07"
 subtitle: "Making a pivot to explore browser-based audio handling while maintaining the project's practical utility"
 ---
 
-### Introduction & Background
+## Introduction & Background
 
 A few weeks ago, I introduced utter-sense, an open-source project that leverages Salesforce's telephony API to enhance customer service interactions. The initial implementation focused on analyzing voice calls in real-time, using utterances to surface relevant knowledge articles through semantic search against unstructured PDF documents stored in a vector database. This foundation proved to be a compelling starting point, but it also sparked my curiosity about the underlying mechanics of audio processing in web browsers.
 
 While the original implementation relied heavily on abstracted APIs, I found myself increasingly curious about what was happening beneath these abstractions. This curiosity led to an interesting pivot in the project's direction, focusing on a more fundamental exploration of browser-based audio handling while maintaining the project's practical utility.
 
-### The Pivot: Voice-Activated Assistants
+## The Pivot: Voice-Activated Assistants
 
 The pivot emerged from a simple question: How can we create a more direct interaction model with Salesforce's AI capabilities? While Salesforce offers powerful generative AI agents, they're currently limited to text-based interactions, similar to the chat-based features of ChatGPT or Claude. I saw an opportunity to enhance this interaction model by adding voice capabilities, creating a bridge between natural spoken language and Salesforce's existing agent infrastructure.
 
 What makes this particularly interesting is Salesforce's Agentforce framework, which allows these AI agents to be configured with specific actions that map to executable code within your Salesforce environment. Combined with their Atlas reasoning engine, this creates a foundation for intelligent voice-driven interactions with your Salesforce instance.
 
-### Use Cases and Requirements
+## Use Cases and Requirements
 
 Consider a common scenario in enterprise environments: managing tasks and calendar events. Instead of navigating through multiple screens and click paths, imagine using voice commands to:
 - Review upcoming tasks for the week
@@ -25,7 +25,7 @@ Consider a common scenario in enterprise environments: managing tasks and calend
 
 The power lies in the combination of voice interaction and the Atlas reasoning engine's ability to understand intent and execute the appropriate configured actions. This creates a more natural and efficient interaction model while leveraging existing Salesforce infrastructure. Not to mention it also eliminates a lot of data entry tasks for users of Salesforce which has historically been a big pain point.
 
-### Technical Stack Breakdown
+## Technical Stack Breakdown
 
 The implementation architecture breaks down into several key components:
 
@@ -41,7 +41,7 @@ While AgentForce's API is still in development, I discovered a workable solution
 Data Layer:
 Rather than implementing a custom data model for conversation tracking, I leveraged Salesforce's existing in-app messaging data structures. This approach provides a robust foundation for tracking participants, messages, timestamps, and other conversation metadata while utilizing Salesforce's managed database infrastructure.
 
-### Next Steps and Future Development
+## Next Steps and Future Development
 
 While the current implementation successfully handles the core test scenarios, there are several areas that I want to dive into for further exploration and refinement:
 
