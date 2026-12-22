@@ -8,7 +8,7 @@ What we protect against, and the controls in place. When a control changes, upda
 |---|---|---|
 | GitHub account takeover → malicious push to `main` | Defaced site, or malware served from `valonintech.dev` | Manual publish gate in Netlify (ADR 0002) |
 | Netlify account takeover | Same as above | Separate Netlify login with 2FA. Email account secured with 2FA. |
-| Malicious or compromised dependency | Code run in CI, or shipped to visitors | No runtime dependencies. Dev tooling (Eleventy, html-validate) is isolated in `tools/`, pinned to exact versions, installed with `npm ci --ignore-scripts`, and never deployed. Build output is committed, so any change it makes to the published HTML shows up in the PR diff. Actions are pinned to commit SHAs. |
+| Malicious or compromised dependency | Code run in CI, or shipped to visitors | No runtime dependencies. Dev tooling (Eleventy and its RSS plugin, html-validate) is isolated in `tools/`, pinned to exact versions, installed with `npm ci --ignore-scripts`, and never deployed. Build output is committed, so any change it makes to the published HTML shows up in the PR diff. Actions are pinned to commit SHAs. |
 | Accidental breakage merged to `main` | Broken live site | CI checks. Deploy preview review before publishing. |
 | Leaking repo-only files | Information disclosure | Only `site/` is published (ADR 0003) |
 
