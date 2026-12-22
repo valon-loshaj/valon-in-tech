@@ -40,6 +40,8 @@ Valon's personal site at `valonintech.dev`. It is a static site: Eleventy render
 
 - **New blog post:** add `src/blog/<slug>.md` with `title`, `date` (`YYYY-MM-DD`) and an optional `subtitle` in its front matter. It appears on `/blog/`, in the feed, and on the home page's latest writing list.
 - **Now page:** edit `src/now.md` and update its *Last updated* line.
+- **Finished a book:** remove it from `src/now.md` (and update that page's date) and add it to the top of this year's list in `src/reading.md`.
+- **Uses page:** edit `src/uses.md`.
 - **Projects:** edit `src/projects.njk`.
 - **Site-wide title, URL or description:** `src/_data/site.json`.
 

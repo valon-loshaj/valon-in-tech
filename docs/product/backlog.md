@@ -9,8 +9,6 @@ Keep this file short and current: remove items when their PR merges, and don't r
 In priority order. An item without a REQ or NFR gets one in `requirements.md` when it's picked up.
 
 - **Refresh the Projects page** (REQ-05). The owner will supply the projects. Side Quest is the only one listed today. Still to confirm: the *(proposed)* write-up format in REQ-05 (why it was built, and what was learned).
-- **Reading list page**: a home for books once they leave the Now page.
-- **`/uses` page**: gear, terminal setup, notebooks and pens. The owner supplies the list.
 
 ## Owner to do (outside the repo)
 
