@@ -52,6 +52,11 @@ tools/                # Eleventy config, package.json, checks
 
 Redirects live in `netlify.toml`.
 
+## Sitemap and robots.txt
+
+- `src/sitemap.njk` renders `/sitemap.xml` from every page in Eleventy's collections, so new pages and posts are included automatically (NFR-08). A page that shouldn't be listed (the 404) sets `eleventyExcludeFromCollections: true`.
+- `src/robots.njk` renders `/robots.txt`. It allows every crawler and points to the sitemap.
+
 ## Delivery plan
 
 Each step is its own PR, previewed and published separately.

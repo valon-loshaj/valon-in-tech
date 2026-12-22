@@ -18,6 +18,7 @@
 | REQ-06 | A Now page covers what Valon is currently learning, reading and training for, with a "last updated" date. | Copy lives in `src/now.md`. Update the date with each change. |
 | REQ-07 | A recruiter can reach LinkedIn (role and experience) in one click from every page. This is secondary in the layout. | Footer link |
 | REQ-08 | Visitors contact Valon through LinkedIn or GitHub. There is no form or public email. | |
+| REQ-09 | Readers can follow the blog in a feed reader, without tracking or an account. | ADR 0006 |
 
 ## Quality
 
@@ -30,6 +31,7 @@
 | NFR-05 | Simple to maintain. Shared layout isn't copy-pasted, and adding a post, project or Now update takes one small change. | B-04 |
 | NFR-06 | Stability first. Experiments never ship on the main site. | |
 | NFR-07 | Basic metadata on every page: description, social preview and canonical URL. | B-10. Site-wide values live in `src/_data/site.json`. A page's description comes from its `description` front matter, then a post's `subtitle`, then the site default. The preview image is `src/assets/social-card.jpg`. |
+| NFR-08 | Search engines can find every public page. | `/sitemap.xml` is generated from the pages themselves, and `/robots.txt` allows all crawlers and points to it. |
 
 ## Decided
 
