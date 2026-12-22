@@ -40,25 +40,25 @@
 <h1>Colophon</h1>
 <p>How this site is built, why it's built that way, and how it got here.</p>
 <h2>The look</h2>
-<p>I love a good notebook and pen, and I love my terminal, so the site is a bit of both. Light mode is graph paper: warm cream, faded blue lines and ink-blue links. Dark mode is a graphite terminal with green accents.</p>
-<p>All of the text is monospace, in whichever font your system already has. The line spacing matches the graph paper, so the words sit on the grid like they would in a real notebook.</p>
+<p>I love a good notebook and pen, and I love my terminal, so the site is a bit of both. I made light mode represent warm cream graph paper, with faded blue lines and ink-blue links. I made dark mode represent a graphite terminal, with green accents.</p>
+<p>I made all of the text monospace, using whichever font your system already has. I also matched the line spacing to the graph paper, so the words sit on the grid like they would in a real notebook.</p>
 <h2>The build</h2>
 <ul>
-<li>Posts and pages are written in Markdown and a few templates.</li>
+<li>I write the posts and pages in Markdown and a few templates.</li>
 <li><a href="https://www.11ty.dev/">Eleventy</a> turns them into plain HTML before anything is deployed.</li>
-<li>The generated HTML is committed to the repo next to its source, and an automated check fails if the two don't match.</li>
+<li>I commit the generated HTML to the repo next to its source, and an automated check fails if the two don't match.</li>
 <li><a href="https://www.netlify.com/">Netlify</a> serves those files as they are. It doesn't build anything.</li>
 </ul>
 <p>There's no framework running in your browser. The only JavaScript is for switching between light and dark.</p>
 <h2>The why</h2>
-<p><strong>Simple and stable.</strong> This is a small personal site, so it should be easy to maintain. Experiments happen elsewhere.</p>
-<p><strong>Nothing from third parties.</strong> No outside scripts, fonts, analytics or trackers. The browser is told to block anything that doesn't come from this site. If you use the theme toggle, your choice is saved in your own browser and that's it.</p>
-<p><strong>A person publishes it.</strong> Merging a change doesn't put it live. I look at a preview, then publish it by hand. Committing the generated HTML helps here too, because I can review exactly what will go out.</p>
+<p>I want this site to be simple and stable. It's a small personal site, so it should be easy to maintain, and I keep my experiments elsewhere.</p>
+<p>I don't use any third-party scripts, fonts, analytics or trackers, and the site tells your browser to block anything that doesn't come from here. If you use the theme toggle, your choice is saved in your own browser and that's it.</p>
+<p>I also publish every change by hand. Merging a change doesn't put it live, so I look at a preview first and then publish it myself. Committing the generated HTML helps here too, because I can review exactly what will go out.</p>
 <h2>A short history</h2>
 <ul>
-<li><strong>December 2023:</strong> The first version, in hand-written HTML, CSS and JavaScript. It started on Heroku and then moved to Netlify.</li>
-<li><strong>January 2025:</strong> A round of updates and fixes. The blog was its own Next.js site back then, on a separate subdomain.</li>
-<li><strong>December 2026:</strong> The redesign you're looking at. I made most of the changes with Claude, starting from written requirements and a record of each decision. The blog moved in here too, and old links to it still work.</li>
+<li>In <strong>December 2023</strong> I built the first version with hand-written HTML, CSS and JavaScript. I started on Heroku and then moved to Netlify.</li>
+<li>In <strong>January 2025</strong> I made a round of updates and fixes. The blog was its own Next.js site back then, on a separate subdomain.</li>
+<li>In <strong>December 2026</strong> I did the redesign you're looking at. I made most of the changes with Claude, starting from written requirements and a record of each decision. I moved the blog in here too, and old links to it still work.</li>
 </ul>
 <h2>The source</h2>
 <p>It's all <a href="https://github.com/valon-loshaj/valon-in-tech">on GitHub</a>, including the <a href="https://github.com/valon-loshaj/valon-in-tech/tree/main/docs/decisions">decision records</a> with the options I didn't pick.</p>
