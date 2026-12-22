@@ -43,13 +43,13 @@
 					<time datetime="2025-02-07">2025-02-07</time>
 					<p class="subtitle">Making a pivot to explore browser-based audio handling while maintaining the project&#39;s practical utility</p>
 				</header>
-<h3>Introduction &amp; Background</h3>
+<h2>Introduction &amp; Background</h2>
 <p>A few weeks ago, I introduced utter-sense, an open-source project that leverages Salesforce's telephony API to enhance customer service interactions. The initial implementation focused on analyzing voice calls in real-time, using utterances to surface relevant knowledge articles through semantic search against unstructured PDF documents stored in a vector database. This foundation proved to be a compelling starting point, but it also sparked my curiosity about the underlying mechanics of audio processing in web browsers.</p>
 <p>While the original implementation relied heavily on abstracted APIs, I found myself increasingly curious about what was happening beneath these abstractions. This curiosity led to an interesting pivot in the project's direction, focusing on a more fundamental exploration of browser-based audio handling while maintaining the project's practical utility.</p>
-<h3>The Pivot: Voice-Activated Assistants</h3>
+<h2>The Pivot: Voice-Activated Assistants</h2>
 <p>The pivot emerged from a simple question: How can we create a more direct interaction model with Salesforce's AI capabilities? While Salesforce offers powerful generative AI agents, they're currently limited to text-based interactions, similar to the chat-based features of ChatGPT or Claude. I saw an opportunity to enhance this interaction model by adding voice capabilities, creating a bridge between natural spoken language and Salesforce's existing agent infrastructure.</p>
 <p>What makes this particularly interesting is Salesforce's Agentforce framework, which allows these AI agents to be configured with specific actions that map to executable code within your Salesforce environment. Combined with their Atlas reasoning engine, this creates a foundation for intelligent voice-driven interactions with your Salesforce instance.</p>
-<h3>Use Cases and Requirements</h3>
+<h2>Use Cases and Requirements</h2>
 <p>Consider a common scenario in enterprise environments: managing tasks and calendar events. Instead of navigating through multiple screens and click paths, imagine using voice commands to:</p>
 <ul>
 <li>Review upcoming tasks for the week</li>
@@ -57,7 +57,7 @@
 <li>Mark tasks as complete</li>
 </ul>
 <p>The power lies in the combination of voice interaction and the Atlas reasoning engine's ability to understand intent and execute the appropriate configured actions. This creates a more natural and efficient interaction model while leveraging existing Salesforce infrastructure. Not to mention it also eliminates a lot of data entry tasks for users of Salesforce which has historically been a big pain point.</p>
-<h3>Technical Stack Breakdown</h3>
+<h2>Technical Stack Breakdown</h2>
 <p>The implementation architecture breaks down into several key components:</p>
 <p>Frontend Framework:
 In keeping with Salesforce's ecosystem, I chose Lightning Web Components (LWC) as the frontend framework. This decision simplifies integration with Salesforce environments while leveraging an open-source framework maintained by their team.</p>
@@ -67,7 +67,7 @@ For handling text-to-speech (TTS) and speech-to-text (STT) functionality, I eval
 While AgentForce's API is still in development, I discovered a workable solution through Salesforce's in-app messaging API. This API, typically used for traditional chatbot sessions, provides the necessary infrastructure for maintaining conversational state and handling message flow with the autonomous agent.</p>
 <p>Data Layer:
 Rather than implementing a custom data model for conversation tracking, I leveraged Salesforce's existing in-app messaging data structures. This approach provides a robust foundation for tracking participants, messages, timestamps, and other conversation metadata while utilizing Salesforce's managed database infrastructure.</p>
-<h3>Next Steps and Future Development</h3>
+<h2>Next Steps and Future Development</h2>
 <p>While the current implementation successfully handles the core test scenarios, there are several areas that I want to dive into for further exploration and refinement:</p>
 <ol>
 <li>Performance optimization of the voice processing pipeline</li>

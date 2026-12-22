@@ -108,6 +108,12 @@ a:hover {
 	background: var(--highlight);
 }
 
+/* The same highlighter and selection block, for text the reader selects. */
+::selection {
+	color: var(--highlight-ink);
+	background: var(--highlight);
+}
+
 :focus-visible {
 	outline: 2px solid var(--accent);
 	outline-offset: 2px;
@@ -311,6 +317,12 @@ pre code {
 	font-size: inherit;
 }
 
+/* Yellow goes muddy on the dark block, so code selects in terminal green in both themes. */
+pre ::selection {
+	color: var(--term-bg);
+	background: var(--term-prompt);
+}
+
 /* ---- Home ---- */
 
 .hero {
@@ -504,8 +516,15 @@ article header time {
 		--accent: #86d39b;
 		--gridline: rgba(134, 211, 155, 0.055);
 		--margin-line: transparent;
+		--highlight: #86d39b;
+		--highlight-ink: #171a1d;
 		--rule: rgba(216, 219, 213, 0.18);
 		--photo-paper: #2a2e31;
 		color-scheme: dark;
+	}
+
+	:root:not([data-theme]) a:hover {
+		color: var(--highlight-ink);
+		background: var(--highlight);
 	}
 }
